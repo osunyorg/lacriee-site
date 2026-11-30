@@ -812,7 +812,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/anne-charlotte
 
 [[redirects]]
 from = "/fr/productions/2015-apparatus-rotatio-1/index.html"
-to = "/fr/productions/2015-chemins-du-desir/"
+to = "/fr/productions/2014-chemins-du-desir/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/olivier-hadouchi/index.html"
@@ -1947,6 +1947,14 @@ from = "/fr/agenda/2025/territoires-extra-ceramique-on-tour-1/index.html"
 to = "/fr/agenda/2026/territoires-extra-impressions-multiples/"
 
 [[redirects]]
+from = "/en/projects/2015-chemins-du-desir/index.html"
+to = "/en/projects/2014-chemins-du-desir/"
+
+[[redirects]]
+from = "/en/projects/2018-patience-exchange/index.html"
+to = "/en/projects/2017-patience-exchange/"
+
+[[redirects]]
 from = "/fr/actualites/2024-04-05-la-manifestation-du-reve/index.html"
 to = "/fr/actualites/2022-12-12-la-manifestation-du-reve/"
 
@@ -2217,6 +2225,10 @@ to = "/fr/centre-dart/"
 [[redirects]]
 from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2024/index.html"
 to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2024/"
+
+[[redirects]]
+from = "/fr/productions/2018-un-desert/index.html"
+to = "/fr/productions/2017-un-desert/"
 
 [[redirects]]
 from = "/en/ressources/archives-of-la-criee/all-editions/editions-1988/index.html"
@@ -2617,6 +2629,10 @@ to = "/fr/agenda/2026/ba-ba-la-criee/"
 [[redirects]]
 from = "/fr/agenda/2026/kesako-la-criee-2-1/index.html"
 to = "/fr/agenda/2026/kesako-la-criee-09/"
+
+[[redirects]]
+from = "/fr/productions/2018-patience-exchange/index.html"
+to = "/fr/productions/2017-patience-exchange/"
 
 [[redirects]]
 from = "/fr/vieux-trucs/oeuvres-produites-202154561/charbel-joseph-h-boutros/index.html"
@@ -3839,6 +3855,10 @@ from = "/fr/programmation/artistes/jockum-nordstrom/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jockum-nordstrom/"
 
 [[redirects]]
+from = "/en/projects/2018-secrets/index.html"
+to = "/en/projects/2017-secrets/"
+
+[[redirects]]
 from = "/fr/ressources/archives/oeuvres-produites/editions/index.html"
 to = "/fr/productions/editions/"
 
@@ -3909,6 +3929,10 @@ to = "/en/files/2026/feuille-de-salle-sombres-realites-dol-de-bretagne-2pdf/"
 [[redirects]]
 from = "/fr/agenda/2009-02-01-des-vues/index.html"
 to = "/fr/agenda/2009/des-vues/"
+
+[[redirects]]
+from = "/fr/agenda/2001/conference-1/index.html"
+to = "/fr/agenda/2001/conference/"
 
 [[redirects]]
 from = "/en/art-mediation/contact-mediation/index.html"
@@ -4299,6 +4323,10 @@ from = "/fr/les-archives/expositions/index.html"
 to = "/fr/programmation/expositions/"
 
 [[redirects]]
+from = "/en/projects/2018-un-desert/index.html"
+to = "/en/projects/2017-un-desert/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/gilles-a-tiberghien/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/gilles-a-tiberghien/"
 
@@ -4573,6 +4601,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/sandra-von-luc
 [[redirects]]
 from = "/fr/agenda/2006-06-30-practice-zero-tolerance/index.html"
 to = "/fr/agenda/2006/practice-zero-tolerance/"
+
+[[redirects]]
+from = "/fr/productions/2015-chemins-du-desir/index.html"
+to = "/fr/productions/2014-chemins-du-desir/"
 
 [[redirects]]
 from = "/fr/programmation/artistes-et-oeuvres-produites/thibaut-aymonin/actualites/index.html"
@@ -5841,6 +5873,10 @@ to = "/en/files/2026/pp-vincentgicquel-lacrieepdf/"
 [[redirects]]
 from = "/en/programmation/cycles/index.html"
 to = "/en/all-the-programme/current-cycle/"
+
+[[redirects]]
+from = "/fr/productions/2018-secrets/index.html"
+to = "/fr/productions/2017-secrets/"
 
 [[redirects]]
 from = "/en/agenda/2024-03-08-anne-charlotte-finel-research-and-creation-residency/index.html"
