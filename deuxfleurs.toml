@@ -2111,6 +2111,10 @@ from = "/fr/agenda/2015-03-13-la-table-gronde/index.html"
 to = "/fr/agenda/2015/la-table-gronde/"
 
 [[redirects]]
+from = "/en/projects/2022-catwalk/index.html"
+to = "/en/projects/2019-catwalk/"
+
+[[redirects]]
 from = "/fr/agenda/2012-01-20-salt-lake/index.html"
 to = "/fr/agenda/2012/salt-lake/"
 
@@ -7013,6 +7017,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/zorana-djakovi
 [[redirects]]
 from = "/fr/productions/2021-revue-lili-la-rozell-et-le-marimba-revue-n-3/index.html"
 to = "/fr/productions/2021-revue-n-3-lili-la-rozell-et-le-marimba/"
+
+[[redirects]]
+from = "/fr/productions/2022-catwalk/index.html"
+to = "/fr/productions/2019-catwalk/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/fanny-martel-1/index.html"
