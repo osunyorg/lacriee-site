@@ -144,6 +144,16 @@
                     .event-categories
                         margin-bottom: $spacing-1
 
+    &--large
+        .event
+            .event-hours
+                time
+                    @include h3
+        
+        @include media-breakpoint-down(desktop)
+            .event
+                .event-schedule
+                    justify-content: space-between
 .events__page,
 .exhibitions__page
     .lead 
