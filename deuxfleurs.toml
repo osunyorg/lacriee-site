@@ -47,16 +47,8 @@ from = "/fr/agenda/2014-04-23-rayon-vert-carte-blanche/index.html"
 to = "/fr/agenda/2014/rayon-vert-carte-blanche/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/"
-
-[[redirects]]
 from = "/en/2026/dp-forever-sixties-art-is-magic-vf-double-pagepdf/index.html"
 to = "/en/files/2026/dp-forever-sixties-art-is-magic-vf-double-pagepdf/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/"
 
 [[redirects]]
 from = "/fr/agenda/2016-05-14-rayon-vert-une-allure-dexpedition/index.html"
@@ -80,7 +72,7 @@ to = "/fr/agenda/2022/concerts-festival-autres-mesures/"
 
 [[redirects]]
 from = "/fr/ressources/archives-de-la-criee/cycles-passes/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/"
 
 [[redirects]]
 from = "/fr/programmation/artistes/lea-muller/index.html"
@@ -93,6 +85,10 @@ to = "/en/artists-authors-curators-etc/katia-kamelie/"
 [[redirects]]
 from = "/fr/productions/1990-monographie-3/index.html"
 to = "/fr/productions/1990-monographie-yvan-salomone/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2017/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2017/"
 
 [[redirects]]
 from = "/fr/agenda/2022-09-24-the-sun-is-my-only-ally-le-soleil-est-mon-seul-allie/index.html"
@@ -132,11 +128,15 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jesse-jones/"
 
 [[redirects]]
 from = "/en/ressources/archives-de-la-criee/all-produced-works/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/marcel-bouche/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/marcel-bouche/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-thematic-cycles/index.html"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/nabil-djedouani/index.html"
@@ -148,7 +148,7 @@ to = "/fr/agenda/2016/jeu-remise-en-jeu/"
 
 [[redirects]]
 from = "/fr/ressources/archives-de-la-criee/cycles-passes/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/"
 
 [[redirects]]
 from = "/fr/agenda/2020-09-26-mime/index.html"
@@ -195,10 +195,6 @@ from = "/fr/auteurices-du-site/daniel-buren/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/daniel-buren/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2015/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2015/"
-
-[[redirects]]
 from = "/fr/agenda/2010-09-01-workshop-migrations/index.html"
 to = "/fr/agenda/2010/workshop-migrations/"
 
@@ -229,6 +225,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/charbel-joseph
 [[redirects]]
 from = "/fr/agenda/2012-01-01-projet-act-art-cooperation-transmission-demockracy/index.html"
 to = "/fr/agenda/2012/projet-act-art-cooperation-transmission-demockracy/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2004/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2004/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/amadou-sanogo/index.html"
@@ -272,7 +272,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/giovanni-giare
 
 [[redirects]]
 from = "/fr/ressources/archives-de-la-criee/cycles-passes/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/martin-ruiz-de-azua/index.html"
@@ -331,6 +331,10 @@ from = "/fr/vieux-trucs/oeuvres-produites-202154561/evariste-richer/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/evariste-richer/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2015/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2015/"
+
+[[redirects]]
 from = "/fr/programmation/oeuvres-produites/elvia-teotski/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/elvia-teotski/"
 
@@ -355,8 +359,8 @@ from = "/fr/productions/2018-souffle/index.html"
 to = "/fr/productions/2017-souffle/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1995/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1995/"
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2018/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2018/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/joachim-monvoisin/index.html"
@@ -459,6 +463,14 @@ from = "/fr/auteurices-du-site/florence-renault-darsi/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/florence-renault-darsi/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-archives-sonores/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-archives-sonores/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-1990/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1990/"
+
+[[redirects]]
 from = "/en/2026/oeuvres-mba-ac-finelpdf/index.html"
 to = "/en/files/2026/oeuvres-mba-ac-finelpdf/"
 
@@ -473,6 +485,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/cheerio/"
 [[redirects]]
 from = "/fr/ressources/correspondances-1/2024-03-12-les-cm2-de-lecole-moulin-du-comte-en-visite-a-la-criee/index.html"
 to = "/fr/actualites/2024-03-12-les-cm2-de-lecole-moulin-du-comte-en-visite-a-la-criee/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-2025/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-2025/"
 
 [[redirects]]
 from = "/fr/programmation/oeuvres-produites-202154561/lotte-arndt/index.html"
@@ -505,6 +521,10 @@ to = "/fr/agenda/2024/programmation-video/"
 [[redirects]]
 from = "/fr/le-centre-dart/mission/index.html"
 to = "/fr/centre-dart/cooperer/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2003/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2003/"
 
 [[redirects]]
 from = "/en/authors-on-this-website/matthieu-gounelle/index.html"
@@ -575,12 +595,16 @@ from = "/fr/agenda/2009-01-01-ma-cabane-au-canada/index.html"
 to = "/fr/agenda/2009/ma-cabane-au-canada/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2025/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2025/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/thibaut-aymonin-contributeur/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thibaut-aymonin-c/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1999/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1999/"
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2002/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2002/"
 
 [[redirects]]
 from = "/fr/agenda/2024-06-01-visite-contee/index.html"
@@ -663,12 +687,12 @@ from = "/fr/vieux-trucs/oeuvres-produites-202154561/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-1987/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-1987/"
-
-[[redirects]]
 from = "/fr/agenda/dans-les-murs/index.html"
 to = "/fr/agenda/rendez-vous-et-evenements/a-la-criee/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2023/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2023/"
 
 [[redirects]]
 from = "/fr/agenda/2024-05-21-gabrielle-manglou-les-enfants-paysage/index.html"
@@ -691,10 +715,6 @@ from = "/fr/agenda/2016-09-01-correspondances-le-monde-a-lenvers/index.html"
 to = "/fr/agenda/2016/correspondances-le-monde-a-lenvers/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1995/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1995/"
-
-[[redirects]]
 from = "/fr/agenda/2022-09-17-katia-kameli-sofiane-saidi-acid-arab/index.html"
 to = "/fr/agenda/2022/concert-he-rai/"
 
@@ -704,7 +724,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/evariste-riche
 
 [[redirects]]
 from = "/fr/programmation/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/madeleine-bernardin-zeyen/index.html"
@@ -733,10 +753,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/david-zerah/"
 [[redirects]]
 from = "/en/2026/pp-mathiscollins-lacrieepdf/index.html"
 to = "/en/files/2026/pp-mathiscollins-lacrieepdf/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1990/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1990/"
 
 [[redirects]]
 from = "/en/2026/cp-evaristericher-lacrieepdf/index.html"
@@ -851,6 +867,10 @@ from = "/fr/agenda/1996-07-09-panoramas-1981-1996-la-collection-du-frac-bretagne
 to = "/fr/agenda/1996/panoramas-1981-1996-la-collection-du-frac-bretagne/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2026/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2026/"
+
+[[redirects]]
 from = "/fr/category/art-au-centre/art-au-centre-expositions/index.html"
 to = "/fr/programmation/expositions/"
 
@@ -887,6 +907,10 @@ from = "/fr/agenda/2016-06-26-visite-de-traverse-le-cri-du-lichen/index.html"
 to = "/fr/agenda/2016/visite-de-traverse-le-cri-du-lichen/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-thematic-cycles/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/index.html"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/"
+
+[[redirects]]
 from = "/fr/agenda/2024-02-02-anne-charlotte-finel/index.html"
 to = "/fr/agenda/2024/respiro/"
 
@@ -900,7 +924,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/lea-muller/"
 
 [[redirects]]
 from = "/fr/programmation/cycle-thematique-festina-lente-hate-toi-lentement/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/"
 
 [[redirects]]
 from = "/fr/agenda/2021-03-27-concert-piano-day/index.html"
@@ -935,6 +959,10 @@ from = "/en/art-center/cooperer/index.html"
 to = "/en/art-center/cooperate/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2021/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2021/"
+
+[[redirects]]
 from = "/fr/les-archives/index.html"
 to = "/fr/programmation/"
 
@@ -963,12 +991,16 @@ from = "/fr/auteurices-du-site/jean-paul-thibeau/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jean-paul-thibeau/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1995/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1995/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/dominique-mahut/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/dominique-mahut/"
 
 [[redirects]]
 from = "/en/ressources/archives-1/index.html"
-to = "/en/archives-of-la-criee/"
+to = "/en/ressources/archives-of-la-criee/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/nicolas-floch/index.html"
@@ -991,10 +1023,6 @@ from = "/fr/agenda/2000-03-17-deplacer/index.html"
 to = "/fr/agenda/2000/deplacer/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2005/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2005/"
-
-[[redirects]]
 from = "/en/authors-on-this-website/emeline-jaret/index.html"
 to = "/en/artists-authors-curators-etc/emeline-jaret/"
 
@@ -1009,6 +1037,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/delia-derbyshi
 [[redirects]]
 from = "/fr/productions/2007-monographie-wang-du-1/index.html"
 to = "/fr/productions/2004-monographie-wang-du-1/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2018/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2018/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/emmanuel-parent/index.html"
@@ -1039,10 +1071,6 @@ from = "/fr/agenda/2026/la-machine-a-poemes-/index.html"
 to = "/fr/agenda/2026/la-machine-a-poemes/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-thematic-cycles/cycle-lili-the-rozell-and-the-marimba-vernacular-and-contemporary-creation/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/cycle-lili-the-rozell-and-the-marimba-vernacular-and-contemporary-creation/"
-
-[[redirects]]
 from = "/fr/agenda/1990-10-24-alain-sechas/index.html"
 to = "/fr/agenda/1990/alain-sechas/"
 
@@ -1061,10 +1089,6 @@ to = "/fr/agenda/2024/vision-dun-avenir/"
 [[redirects]]
 from = "/fr/auteurices-du-site/samira-x-samira-sahnoun/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/samira-x-samira-sahnoun/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2011/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2011/"
 
 [[redirects]]
 from = "/fr/agenda/1989-07-01-lordre-total/index.html"
@@ -1091,12 +1115,12 @@ from = "/fr/agenda/2020-09-27-territoires-extra/index.html"
 to = "/fr/agenda/2020/territoires-extra-4/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/matthieu-laurette-laurette/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/matthieu-laurette/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2013/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2013/"
 
 [[redirects]]
 from = "/fr/agenda/2023-10-12-avaler-les-cyclones/index.html"
@@ -1139,16 +1163,20 @@ from = "/fr/programmation/artistes/jeremy-deller/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jeremy-deller/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1995/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1995/"
+
+[[redirects]]
 from = "/fr/agenda/1992-01-18-dehors/index.html"
 to = "/fr/agenda/1992/dehors/"
 
 [[redirects]]
-from = "/fr/agenda/2017-04-01-spoken-word-une-chanson-parlee/index.html"
-to = "/fr/agenda/2017/spoken-word-une-chanson-parlee/"
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1991/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1991/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2010/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2010/"
+from = "/fr/agenda/2017-04-01-spoken-word-une-chanson-parlee/index.html"
+to = "/fr/agenda/2017/spoken-word-une-chanson-parlee/"
 
 [[redirects]]
 from = "/en/authors-on-this-website/george-kubler/index.html"
@@ -1232,7 +1260,7 @@ to = "/fr/agenda/2023/conference-temps-utopies-et-transitions-1-il-est-temps-d-e
 
 [[redirects]]
 from = "/en/all-the-programme/current-cycle/festina-lente-make-haste-slowly/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/yann-beauvais/index.html"
@@ -1323,10 +1351,6 @@ from = "/fr/auteurices-du-site/rainer-ganahl/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/rainer-ganahl/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-1986/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-1986/"
-
-[[redirects]]
 from = "/fr/elvia-teotski-molusma-ressources-pedagogiques/index.html"
 to = "/fr/ressources/ressources-pedagogiques/elvia-teotski-molusma-ressources-pedagogiques/"
 
@@ -1347,10 +1371,6 @@ from = "/en/agenda/2021-12-03-ways-of-publishing/index.html"
 to = "/en/agenda/2021/ways-of-publishing/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2001/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2001/"
-
-[[redirects]]
 from = "/fr/productions/2018-cartes-sans-memoires-1-5/index.html"
 to = "/fr/productions/2017-cartes-sans-memoires-1-5/"
 
@@ -1367,10 +1387,6 @@ from = "/en/agenda/2023-04-16-lueurs-de-lune-told-and-signed-visite-in-lsf/index
 to = "/en/agenda/2023/lueurs-de-lune-told-and-signed-visite-in-lsf/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1987/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-1987/"
-
-[[redirects]]
 from = "/fr/vieux-trucs/oeuvres-produites-202154561/judith-kakon/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/judith-kakon/"
 
@@ -1383,8 +1399,16 @@ from = "/fr/auteurices-du-site/jean-michel-alberola/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jean-michel-alberola/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-produced-works/oeuvres-produites-en-2000/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-2000/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/erin-cornell/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/erin-cornell/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2011/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2011/"
 
 [[redirects]]
 from = "/fr/productions/2017-siham-hafida/index.html"
@@ -1423,6 +1447,10 @@ from = "/fr/agenda/2010-06-12-brouillon/index.html"
 to = "/fr/agenda/2010/brouillon/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1999/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1999/"
+
+[[redirects]]
 from = "/fr/agenda/2013-09-20-un-grand-ensemble/index.html"
 to = "/fr/agenda/2013/un-grand-ensemble/"
 
@@ -1439,16 +1467,16 @@ from = "/en/agenda/2021-12-11-conference-dialogue-avec-les-criquets/index.html"
 to = "/en/agenda/2021/conference-dialogue-avec-les-criquets/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2004/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2004/"
-
-[[redirects]]
 from = "/fr/programmation/cycle-thematique-festina-lente-hate-toi-lentement-1/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/johanna-rocard/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/johanna-rocard/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-1986/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1986/"
 
 [[redirects]]
 from = "/fr/programmation/editions-et-recherche/index.html"
@@ -1472,11 +1500,7 @@ to = "/fr/agenda/2008/1ere-edition-des-ateliers-de-rennes-biennale-dart-contempo
 
 [[redirects]]
 from = "/en/ressources/archives-de-la-criee/tous-les-cycles-thematiques/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/"
 
 [[redirects]]
 from = "/fr/agenda/2009-10-23-lombre-le-reflet-lecho-oeuvres-recentes-du-fonds-communal-dart-contemporain-de-la-ville-de-rennes/index.html"
@@ -1497,10 +1521,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/leon-tarasewic
 [[redirects]]
 from = "/fr/auteurices-du-site/gustav-metzger/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/gustav-metzger/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-thematic-cycles/cycle-courir-les-rues-battre-la-campagne-fendre-les-flots/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/cycle-courir-les-rues-battre-la-campagne-fendre-les-flots/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/klaus-scherubel/index.html"
@@ -1571,10 +1591,6 @@ from = "/fr/auteurices-du-site/virginie-jourdain/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/virginie-jourdain/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2001/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2001/"
-
-[[redirects]]
 from = "/en/art-mediation/presentation/index.html"
 to = "/en/art-education/presentation/"
 
@@ -1619,10 +1635,6 @@ from = "/fr/agenda/1998/a-propos-dune-oeuvre-une-heure-pour-aborder-loeuvre-de-d
 to = "/fr/agenda/1998/a-propos-dune-oeuvre-une-heure-pour-aborder-loeuvre-de-didier-vermeiren-bacchanale/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2009/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2009/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/robert-cailliau/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/robert-cailliau/"
 
@@ -1663,8 +1675,16 @@ from = "/fr/actualites/2024-04-05-decouverte-du-podcast-par-les-cm2-et-les-cm1/i
 to = "/fr/actualites/2022-11-25-decouverte-du-podcast-par-les-cm2-et-les-cm1/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2009/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2009/"
+
+[[redirects]]
 from = "/fr/programmation/artistes/equipe-editoriale/index.html"
 to = "/fr/equipe-editoriale/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/index.html"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/ariane-michel/index.html"
@@ -1683,8 +1703,12 @@ from = "/en/agenda/2024-11-14-meeting-pierre-jean-giloux/index.html"
 to = "/en/agenda/2024/meeting-pierre-jean-giloux/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-1990/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-1990/"
+
+[[redirects]]
 from = "/en/ressources/archives-1/all-produced-works/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/"
 
 [[redirects]]
 from = "/fr/programmation/oeuvres-produites-202154561/elvia-teotski/index.html"
@@ -1715,10 +1739,6 @@ from = "/fr/auteurices-du-site/jota-castro/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jota-castro/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1991/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1991/"
-
-[[redirects]]
 from = "/en/agenda/2024-03-09-une-apres-midi-en-foret/index.html"
 to = "/en/agenda/2024/une-apres-midi-en-foret/"
 
@@ -1739,16 +1759,16 @@ from = "/fr/a-supprimer/correspondances-1/2024-03-12-les-cm2-de-lecole-moulin-du
 to = "/fr/actualites/2024-03-12-les-cm2-de-lecole-moulin-du-comte-en-visite-a-la-criee/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2000/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2000/"
-
-[[redirects]]
 from = "/fr/agenda/2001-01-12-critique-et-utopie/index.html"
 to = "/fr/agenda/2001/critique-et-utopie/"
 
 [[redirects]]
 from = "/fr/publics/index.html"
 to = "/fr/informations-pratiques/votre-visite/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2027/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2027/"
 
 [[redirects]]
 from = "/fr/agenda/2016-03-30-rayon-vert-projection-et-rencontre/index.html"
@@ -1823,6 +1843,10 @@ from = "/fr/agenda/2014-06-05-one-thing-after-another/index.html"
 to = "/fr/agenda/2014/one-thing-after-another/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2002/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2002/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/boogie/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/boogie/"
 
@@ -1847,10 +1871,6 @@ from = "/en/agenda/2024-06-01-narrated-visit/index.html"
 to = "/en/agenda/2024/narrated-visit/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1991/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1991/"
-
-[[redirects]]
 from = "/fr/programmation/artistes-et-oeuvres-produites/thibaut-aymonin-contributeur/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thibaut-aymonin-c/"
 
@@ -1864,7 +1884,11 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/henri-chopin/"
 
 [[redirects]]
 from = "/fr/ressources/archives-bon-contenu-mais-mauvaise-utilisation/cycles-passes/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2024/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2024/"
 
 [[redirects]]
 from = "/fr/actualites/2024-04-05-observacteur/index.html"
@@ -2003,6 +2027,10 @@ from = "/fr/auteurices-du-site/gurvan-tymen/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/gurvan-tymen/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2000/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2000/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/klaus-fruchtnis/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/klaus-fruchtnis/"
 
@@ -2015,16 +2043,8 @@ from = "/fr/auteurices-du-site/jean-dupuy/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jean-dupuy/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2027/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2027/"
-
-[[redirects]]
 from = "/fr/cycle-thematique-festina-lente-hate-toi-lentement/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-2000/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/oeuvres-produites-en-2000/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/"
 
 [[redirects]]
 from = "/fr/agenda/2026/kesako-la-criee-06-08-1/index.html"
@@ -2033,10 +2053,6 @@ to = "/fr/agenda/2026/kesako-la-criee-13-08/"
 [[redirects]]
 from = "/fr/agenda/2023-06-10-art-is-magic-jeremy-deller/index.html"
 to = "/fr/agenda/2023/art-is-magic/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2026/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2026/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/line-simon/index.html"
@@ -2052,7 +2068,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thibaut-aymoni
 
 [[redirects]]
 from = "/fr/ressources/archives-saisons-passees/cycles-passes/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/"
 
 [[redirects]]
 from = "/fr/ressources/archives/oeuvres-produites/2023-le-monde-foudroye-2023/index.html"
@@ -2061,6 +2077,14 @@ to = "/fr/productions/2023-le-monde-foudroye/"
 [[redirects]]
 from = "/fr/auteurices-du-site/shimabuku/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/shimabuku/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2007/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2007/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-2023/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-2023/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/estelle-chaigne/index.html"
@@ -2083,6 +2107,10 @@ from = "/fr/auteurices-du-site/fabien-vallos/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/fabien-vallos/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-thematic-cycles/cycle-lili-the-rozell-and-the-marimba-vernacular-and-contemporary-creation/index.html"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/cycle-lili-the-rozell-and-the-marimba-vernacular-and-contemporary-creation/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/simon-hecquet/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/simon-hecquet/"
 
@@ -2093,10 +2121,6 @@ to = "/fr/agenda/2007/habiter/"
 [[redirects]]
 from = "/fr/auteurices-du-site/aline-morvan/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/aline-morvan/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1992/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-1992/"
 
 [[redirects]]
 from = "/fr/agenda/1989-10-25-1969-1989/index.html"
@@ -2135,10 +2159,6 @@ from = "/fr/actualites/2024-04-05-visites-des-l1-arts-plastiques/index.html"
 to = "/fr/actualites/2022-11-03-visites-des-l1-arts-plastiques/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-thematic-cycles/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/emilie-jouvet/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/emilie-jouvet/"
 
@@ -2173,6 +2193,10 @@ to = "/fr/agenda/2022/compagnonage-action-culturelle-au-cours-des-expos/"
 [[redirects]]
 from = "/fr/agenda/2025-03-18-decoloniser-le-droit-de-marine-calmet/index.html"
 to = "/fr/agenda/2025/decoloniser-le-droit-de-marine-calmet/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2000/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2000/"
 
 [[redirects]]
 from = "/fr/agenda/2019-06-26-rayon-vert-performances-litteraires-et-culinaires-les-nourritures-criees/index.html"
@@ -2211,8 +2235,16 @@ from = "/en/2026/index.html"
 to = "/en/files/2026/pr-sculpting-defpdf/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2014/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2014/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2012/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2012/"
+
+[[redirects]]
 from = "/fr/festina-lente-hate-toi-lentement/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/martine-chemana-1/index.html"
@@ -2227,16 +2259,8 @@ from = "/fr/archives-1/2021-2022/le-centre-dart/index.html"
 to = "/fr/centre-dart/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2024/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2024/"
-
-[[redirects]]
 from = "/fr/productions/2018-un-desert/index.html"
 to = "/fr/productions/2017-un-desert/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-1988/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-1988/"
 
 [[redirects]]
 from = "/fr/actualites/2024-04-05-devoiler-lintime/index.html"
@@ -2256,7 +2280,7 @@ to = "/fr/agenda/1989/rapide-retrospective-1964-1980/"
 
 [[redirects]]
 from = "/en/ressources/archives-of-la-criee/all-editions/editions-1990-1/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-1991/"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-1991/"
 
 [[redirects]]
 from = "/fr/equipe/equipe-editoriale/index.html"
@@ -2292,7 +2316,7 @@ to = "/fr/agenda/2021/atelier-pour-enfants-la-petite-fabrique/"
 
 [[redirects]]
 from = "/fr/ressources/archives-saisons-passees/index.html"
-to = "/fr/archives-de-la-criee/"
+to = "/fr/ressources/archives-de-la-criee/"
 
 [[redirects]]
 from = "/fr/agenda/2015-12-12-performance-rendre-compte/index.html"
@@ -2351,10 +2375,6 @@ from = "/fr/auteurices-du-site/francoise-parfait/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/francoise-parfait/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-1990/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-1990/"
-
-[[redirects]]
 from = "/fr/agenda/2022-05-01-batailles-nocturnes-1/index.html"
 to = "/fr/agenda/2022/batailles-nocturnes-1/"
 
@@ -2379,10 +2399,6 @@ from = "/en/authors-on-this-website/kuba-szreder/index.html"
 to = "/en/artists-authors-curators-etc/kuba-szreder/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1999/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1999/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/darielle-tillon/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/darielle-tillon/"
 
@@ -2403,10 +2419,6 @@ from = "/fr/auteurices-du-site/eric-giraudet-de-boudemange-1/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/eric-giraudet-de-boudemange-1/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2007/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2007/"
-
-[[redirects]]
 from = "/fr/agenda/2014-03-14-les-horizons/index.html"
 to = "/fr/agenda/2014/les-horizons/"
 
@@ -2419,12 +2431,20 @@ from = "/fr/programmation/oeuvres-produites-202154561/gilles-a-tiberghien/index.
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/gilles-a-tiberghien/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2019/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2019/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/emma-charlotte-gobry-laurencin/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/emma-charlotte-gobry-laurencin/"
 
 [[redirects]]
 from = "/fr/agenda/2014-11-26-rayon-vert-concert/index.html"
 to = "/fr/agenda/2014/rayon-vert-concert/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/"
 
 [[redirects]]
 from = "/fr/agenda/1996-04-10-rosemarie-trocke/index.html"
@@ -2437,6 +2457,10 @@ to = "/en/agenda/2024/the-intertidal-zone/"
 [[redirects]]
 from = "/fr/auteurices-du-site/christian-xatrec/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/christian-xatrec/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2001/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2001/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/teresa-margolles/index.html"
@@ -2465,10 +2489,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/anne-charlotte
 [[redirects]]
 from = "/fr/auteurices-du-site/monika-branicka/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/monika-branicka/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-2021/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-2021/"
 
 [[redirects]]
 from = "/fr/agenda/2016-06-01-sentier-battu/index.html"
@@ -2511,10 +2531,6 @@ from = "/fr/programmation/oeuvres-produites/bertille-bak/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/bertille-bak/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1988/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-1988/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/bill-jacobson/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/bill-jacobson/"
 
@@ -2539,10 +2555,6 @@ from = "/en/authors-on-this-website/judith-kakon/index.html"
 to = "/en/artists-authors-curators-etc/judith-kakon/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2012/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2012/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/eric-thomas/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/eric-thomas/"
 
@@ -2552,7 +2564,7 @@ to = "/en/agenda/2022/echos-d-expos-1/"
 
 [[redirects]]
 from = "/fr/ressources/archives-1/cycles-passes/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/sebastien-reuze/index.html"
@@ -2565,10 +2577,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/euridice-zaitu
 [[redirects]]
 from = "/fr/horaires/index.html"
 to = "/fr/informations-pratiques/acces-et-horaires/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2022/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2022/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/marcel-dinahet/index.html"
@@ -2601,10 +2609,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/catherine-rann
 [[redirects]]
 from = "/fr/auteurices-du-site/jerome-gras/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jerome-gras/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-2025/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-2025/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/simon-starling/index.html"
@@ -2677,10 +2681,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/sara-magenheim
 [[redirects]]
 from = "/fr/ressources/les-correspondants/jeremy-deller-art-is-magic-les-correspondants/index.html"
 to = "/fr/ressources/correspondances/jeremy-deller-art-is-magic-les-correspondants/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1992/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1992/"
 
 [[redirects]]
 from = "/fr/actualites/2024-03-12-se-jouer-de-la-vision-dsaa-brequigny/index.html"
@@ -2831,6 +2831,10 @@ from = "/fr/agenda/2017-07-01-performances-lettres-a-l-exposition/index.html"
 to = "/fr/agenda/2017/performances-lettres-a-l-exposition/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/"
+
+[[redirects]]
 from = "/fr/agenda/2021-02-15-residence-et-jumelage-aurelie-ferruel-florentine-guedon/index.html"
 to = "/fr/agenda/2021/la-ou-je-suis-la-d-ou-je-viens-la-ou-je-vais/"
 
@@ -2868,7 +2872,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/philippe-van-c
 
 [[redirects]]
 from = "/en/all-the-programme/festina-lente-make-haste-slowly/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/samir-ramdani/index.html"
@@ -2881,6 +2885,10 @@ to = "/fr/agenda/2011/men-at-work-go-slow/"
 [[redirects]]
 from = "/en/equipe/thomas-gaugain/index.html"
 to = "/en/artists-authors-curators-etc/thomas-gaugain/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-1991/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1991/"
 
 [[redirects]]
 from = "/fr/programmation/artistes-et-oeuvres-produites/lotte-arndt/index.html"
@@ -2907,6 +2915,10 @@ from = "/fr/auteurices-du-site/nassim-azarzar/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/nassim-azarzar/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2003/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2003/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/nathalie-travers/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/nathalie-travers/"
 
@@ -2917,10 +2929,6 @@ to = "/en/artists-authors-curators-etc/julien-laforge/"
 [[redirects]]
 from = "/fr/preparer-votre-visite/individuels-et-familles/index.html"
 to = "/fr/informations-pratiques/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2014/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2014/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/simone-decker/index.html"
@@ -2991,6 +2999,10 @@ from = "/fr/auteurices-du-site/christian-bontzolakis/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/christian-bontzolakis/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-1989/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1989/"
+
+[[redirects]]
 from = "/fr/jeremy-deller/index.html"
 to = "/fr/agenda/2023/art-is-magic/"
 
@@ -3015,6 +3027,10 @@ from = "/fr/auteurices-du-site/emilie-duval/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/emilie-duval/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-1988/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1988/"
+
+[[redirects]]
 from = "/fr/agenda/expositions-dans-les-murs/index.html"
 to = "/fr/agenda/expositions-a-la-criee/"
 
@@ -3028,7 +3044,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/rasa-todosijev
 
 [[redirects]]
 from = "/en/ressources/archives-de-la-criee/index.html"
-to = "/en/archives-of-la-criee/"
+to = "/en/ressources/archives-of-la-criee/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/francois-piron/index.html"
@@ -3039,12 +3055,16 @@ from = "/fr/auteurices-du-site/simon-augade/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/simon-augade/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1990/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1990/"
+
+[[redirects]]
 from = "/fr/agenda/2011-09-01-correspondances-identites-espaces-deplacements-democratie/index.html"
 to = "/fr/agenda/2011/correspondances-identites-espaces-deplacements-democratie/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2019/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2019/"
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2008/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2008/"
 
 [[redirects]]
 from = "/fr/programmation/artistes/gilles-a-tiberghien/index.html"
@@ -3100,7 +3120,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/vincent-victor
 
 [[redirects]]
 from = "/en/ressources/archives-de-la-criee/all-editions/index.html"
-to = "/en/archives-of-la-criee/all-editions/"
+to = "/en/ressources/archives-of-la-criee/all-editions/"
 
 [[redirects]]
 from = "/en/agenda/2022-04-03-la-petite-fabrique-3/index.html"
@@ -3115,16 +3135,12 @@ from = "/fr/auteurices-du-site/hubert-renard/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/hubert-renard/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2003/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2003/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/eric-watier/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/eric-watier/"
 
 [[redirects]]
 from = "/fr/ressources/archives-de-la-criee/cycles-passes/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/"
 
 [[redirects]]
 from = "/fr/agenda/2016-01-16-concert-tre-soli/index.html"
@@ -3163,8 +3179,12 @@ from = "/fr/agenda/1991-10-12-photographies-en-tout-genre/index.html"
 to = "/fr/agenda/1991/photographies-en-tout-genre/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2006/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2006/"
+
+[[redirects]]
 from = "/fr/programmation/festina-lente-hate-toi-lentement/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/"
 
 [[redirects]]
 from = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/laura-vasquez/index.html"
@@ -3177,6 +3197,10 @@ to = "/fr/productions/2017-ici/"
 [[redirects]]
 from = "/fr/vieux-trucs/oeuvres-produites-202154561/rasmus-myrup/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/rasmus-myrup/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1991/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1991/"
 
 [[redirects]]
 from = "/fr/programmation/artistes/elvia-teotski/index.html"
@@ -3197,6 +3221,10 @@ to = "/fr/ressources/correspondances/bertille-bak-dark-en-ciel-les-correspondant
 [[redirects]]
 from = "/fr/auteurices-du-site/mathilde-seguin/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/mathilde-seguin/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/index.html"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/"
 
 [[redirects]]
 from = "/fr/ressources/les-correspondants/charbel-joseph-h-boutros-the-sun-is-my-only-ally-le-soleil-est-mon-seul-allie-les-correspondants/index.html"
@@ -3255,10 +3283,6 @@ from = "/fr/agenda/2008-05-26-1ere-edition-des-ateliers-de-rennes-biennale-dart-
 to = "/fr/agenda/2008/1ere-edition-des-ateliers-de-rennes-biennale-dart-contemporain-think-tank/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2008/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2008/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/jochen-gerz/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jochen-gerz/"
 
@@ -3277,10 +3301,6 @@ to = "/en/agenda/2024/vision-dun-avenir/"
 [[redirects]]
 from = "/fr/auteurices-du-site/vir-andres-hera/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/vir-andres-hera/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2022/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2022/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/francoise-janicot/index.html"
@@ -3304,7 +3324,7 @@ to = "/fr/agenda/rendez-vous-et-evenements/hors-les-murs/"
 
 [[redirects]]
 from = "/en/all-the-programme/cycles/festina-lente-make-haste-slowly/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/marko-stamenkovic/index.html"
@@ -3372,7 +3392,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/freek-lhomme/"
 
 [[redirects]]
 from = "/fr/ressources/archives-1/cycles-passes/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/"
 
 [[redirects]]
 from = "/fr/agenda/2020-02-04-rayon-vert-performance-visite-de-travers/index.html"
@@ -3381,10 +3401,6 @@ to = "/fr/agenda/2020/rayon-vert-performance-visite-de-travers/"
 [[redirects]]
 from = "/fr/actualites/2024-04-05-realites-imaginaires-et-objets-oniriques/index.html"
 to = "/fr/actualites/2022-12-12-realites-imaginaires-et-objets-oniriques/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2011/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2011/"
 
 [[redirects]]
 from = "/en/agenda/2021-09-25-round-table-echappees-ferales/index.html"
@@ -3407,6 +3423,10 @@ from = "/fr/productions/2023-le-monde-foudroye-2023/index.html"
 to = "/fr/productions/2023-le-monde-foudroye/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2024/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2024/"
+
+[[redirects]]
 from = "/fr/agenda/2024-11-01-la-multiplicite-des-etoiles/index.html"
 to = "/fr/agenda/2024/la-multiplicite-des-etoiles/"
 
@@ -3421,10 +3441,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jean-marie-gal
 [[redirects]]
 from = "/fr/agenda/2024-02-09-respiro/index.html"
 to = "/fr/agenda/2024/respiro/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2022/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2022/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/wim-delvoye/index.html"
@@ -3445,6 +3461,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/"
 [[redirects]]
 from = "/fr/actualites/2024-04-05-echos-dexpo-chez-les-cm1/index.html"
 to = "/fr/actualites/2022-11-25-echos-dexpo-chez-les-cm1/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1999/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1999/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/vincent-victor-jouffe-1/index.html"
@@ -3468,7 +3488,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/claire-daudin/
 
 [[redirects]]
 from = "/fr/programmation/cycles/festina-lente-hate-toi-lentement/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/russell-crotty/index.html"
@@ -3499,8 +3519,8 @@ from = "/en/2026/dp-en-katiakameli-lacriee-1pdf/index.html"
 to = "/en/files/2026/dp-en-katiakameli-lacriee-1pdf/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/"
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2013/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2013/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/terre-thaemlitz/index.html"
@@ -3547,10 +3567,6 @@ from = "/fr/programmation/artistes/bertille-bak/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/bertille-bak/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2007/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2007/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/monique-frydman/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/monique-frydman/"
 
@@ -3560,7 +3576,7 @@ to = "/en/agenda/2022/cultural-actions-association-bulles-de-francais/"
 
 [[redirects]]
 from = "/fr/programmation/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-lili-la-rozell-et-le-marimba-vernaculaire-et-creation-contemporaine/"
 
 [[redirects]]
 from = "/en/equipe/judith-kakon/index.html"
@@ -3569,10 +3585,6 @@ to = "/en/artists-authors-curators-etc/judith-kakon/"
 [[redirects]]
 from = "/fr/programmation/artistes/kantuta-quiros/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/kantuta-quiros/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/index.html"
-to = "/en/archives-of-la-criee/"
 
 [[redirects]]
 from = "/fr/agenda/2015-12-11-lepais-reel/index.html"
@@ -3607,10 +3619,6 @@ from = "/fr/agenda/2017-06-24-sibyl-sybil/index.html"
 to = "/fr/agenda/2017/sibyl-sybil/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2025/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2025/"
-
-[[redirects]]
 from = "/fr/le-centre-dart/histoire/index.html"
 to = "/fr/centre-dart/histoire/"
 
@@ -3636,15 +3644,11 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/bertille-bak/"
 
 [[redirects]]
 from = "/fr/ressources/archives/index.html"
-to = "/fr/archives-de-la-criee/"
+to = "/fr/ressources/archives-de-la-criee/"
 
 [[redirects]]
 from = "/en/agenda/2022-05-01-thomas-gaugain/index.html"
 to = "/en/agenda/2022/rennes-babylone/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2012/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2012/"
 
 [[redirects]]
 from = "/en/2026/cp-humanoplanctonpdf/index.html"
@@ -3723,6 +3727,10 @@ from = "/fr/auteurices-du-site/gareth-moore/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/gareth-moore/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-1991/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-1991/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/jonny-banger/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jonny-banger/"
 
@@ -3740,7 +3748,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/stephane-dorin
 
 [[redirects]]
 from = "/en/festina-lente-make-haste-slowly/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/"
 
 [[redirects]]
 from = "/fr/agenda/2024-04-18-programmation-video-anne-charlotte-finel/index.html"
@@ -3801,10 +3809,6 @@ to = "/fr/agenda/2023/conference-temps-utopies-et-transitions-1-il-est-temps-d-e
 [[redirects]]
 from = "/fr/agenda/2015-10-01-humano-plancton-1/index.html"
 to = "/fr/agenda/2015/humano-plancton-1/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2025/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2025/"
 
 [[redirects]]
 from = "/en/2026/dp-lacriee-evaristericher-webpdf/index.html"
@@ -3879,6 +3883,10 @@ from = "/fr/ressources/les-correspondants/elvia-teotski-molusma-les-correspondan
 to = "/fr/ressources/correspondances/elvia-teotski-molusma-les-correspondants/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-2021/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-2021/"
+
+[[redirects]]
 from = "/en/agenda/2022-09-01-residency-workshop-isabelle-arthuis/index.html"
 to = "/en/agenda/2022/residency-workshop-isabelle-arthuis/"
 
@@ -3915,8 +3923,16 @@ from = "/fr/programmation/oeuvres-produites/thibaut-aymonin/actualites/index.htm
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thibaut-aymonin/actualites/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-1989/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-1989/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2011/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2011/"
+
+[[redirects]]
 from = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-2024/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2024/"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2024/"
 
 [[redirects]]
 from = "/en/2026/cp-pj-giloux-enpdf/index.html"
@@ -3947,6 +3963,10 @@ from = "/fr/projets/2023-cyclone-2023/index.html"
 to = "/fr/productions/2023-cyclone/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2004/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2004/"
+
+[[redirects]]
 from = "/en/art-mediation/early-childhood/index.html"
 to = "/en/art-education/early-childhood/"
 
@@ -3964,7 +3984,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jean-claude-le
 
 [[redirects]]
 from = "/fr/programmation/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/"
 
 [[redirects]]
 from = "/en/agenda/2022-08-17-le-banquet-celeste/index.html"
@@ -3973,6 +3993,10 @@ to = "/en/agenda/2022/le-banquet-celeste/"
 [[redirects]]
 from = "/fr/periscolaires-et-extra-scolaires/index.html"
 to = "/fr/mediation/periscolaires-et-centres-de-loisirs/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2023/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2023/"
 
 [[redirects]]
 from = "/en/agenda/2019-09-10-lea-benetou-yann-baizid-et-fanny-martel/index.html"
@@ -3992,7 +4016,7 @@ to = "/fr/agenda/2014/courir-les-rues-de-villejean/"
 
 [[redirects]]
 from = "/fr/ressources/archives-1/index.html"
-to = "/fr/archives-de-la-criee/"
+to = "/fr/ressources/archives-de-la-criee/"
 
 [[redirects]]
 from = "/fr/agenda/2021-10-25-cyrille-bret-sophie-houdart-elvia-teotski-et-lotte-arndt/index.html"
@@ -4011,12 +4035,16 @@ from = "/fr/auteurices-du-site/burkard-blumlein/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/burkard-blumlein/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/index.html"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/"
+
+[[redirects]]
 from = "/fr/programmation/artistes-et-oeuvres-produites/paul-collins/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/paul-collins/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2017/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2017/"
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2008/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2008/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/nathalie-collantes/index.html"
@@ -4025,10 +4053,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/nathalie-colla
 [[redirects]]
 from = "/en/agenda/2026/kesako-la-criee-2-1-1-2/index.html"
 to = "/en/agenda/2026/kesako-la-criee-27-08/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2002/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2002/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/alan-kane/index.html"
@@ -4103,16 +4127,16 @@ from = "/en/2026/affiches-colloquepdf/index.html"
 to = "/en/files/2026/affiches-colloquepdf/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2008/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2008/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/lucy-skaer/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/lucy-skaer/"
 
 [[redirects]]
 from = "/fr/agenda/2013-10-01-les-eblouis/index.html"
 to = "/fr/agenda/2013/les-eblouis/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2012/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2012/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/claire-kueny/index.html"
@@ -4168,7 +4192,7 @@ to = "/fr/agenda/2021/la-couleur-crue/"
 
 [[redirects]]
 from = "/en/ressources/archives-de-la-criee/toutes-les-editions/index.html"
-to = "/en/archives-of-la-criee/all-editions/"
+to = "/en/ressources/archives-of-la-criee/all-editions/"
 
 [[redirects]]
 from = "/fr/agenda/1995-10-20-vito-acconci/index.html"
@@ -4201,10 +4225,6 @@ to = "/en/artists-authors-curators-etc/thibaut-aymonin-contributeur/posts/"
 [[redirects]]
 from = "/fr/auteurices-du-site/stephanie-sagot/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/stephanie-sagot/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-2026/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-2026/"
 
 [[redirects]]
 from = "/en/equipe/evariste-richer/index.html"
@@ -4275,12 +4295,12 @@ from = "/fr/auteurices-du-site/atelier-van-lieshout/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/atelier-van-lieshout/"
 
 [[redirects]]
-from = "/fr/auteurices-du-site/ana-vaz/index.html"
-to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/ana-vaz/"
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2010/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2010/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1992/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1992/"
+from = "/fr/auteurices-du-site/ana-vaz/index.html"
+to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/ana-vaz/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/robert-filliou/index.html"
@@ -4297,6 +4317,10 @@ to = "/fr/agenda/2022/exposition-thomas-gaugain/"
 [[redirects]]
 from = "/fr/auteurices-du-site/keren-detton/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/keren-detton/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1992/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-1992/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/blaise-drummond/index.html"
@@ -4333,6 +4357,10 @@ to = "/en/projects/2017-un-desert/"
 [[redirects]]
 from = "/fr/auteurices-du-site/gilles-a-tiberghien/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/gilles-a-tiberghien/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-1987/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-1987/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/thomas-salvador/index.html"
@@ -4411,10 +4439,6 @@ from = "/fr/auteurices-du-site/francis-raynaud/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/francis-raynaud/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-archives-sonores/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-archives-sonores/"
-
-[[redirects]]
 from = "/fr/agenda/2024-01-03-anne-charlotte-finel/index.html"
 to = "/fr/agenda/2024/respiro/"
 
@@ -4439,16 +4463,20 @@ from = "/fr/auteurices-du-site/joelle-zask/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/joelle-zask/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-1992/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1992/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-2026/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-2026/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/jean-marie-perdrix/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jean-marie-perdrix/"
 
 [[redirects]]
 from = "/fr/agenda/2024-03-20-arpentage-2/index.html"
 to = "/fr/agenda/2024/arpentage-2/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2018/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2018/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/thierry-crombet/index.html"
@@ -4547,6 +4575,10 @@ from = "/fr/agenda/2023-07-21-visite-et-atelier-en-famille-magic-day/index.html"
 to = "/fr/agenda/2023/visite-et-atelier-en-famille-magic-day/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-1986/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-1986/"
+
+[[redirects]]
 from = "/fr/agenda/2013-12-13-safe-sounds/index.html"
 to = "/fr/agenda/2013/safe-sounds/"
 
@@ -4616,7 +4648,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thibaut-aymoni
 
 [[redirects]]
 from = "/en/ressources/archives-de-la-criee/all-thematic-cycles/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/"
 
 [[redirects]]
 from = "/fr/mediation-1/index.html"
@@ -4651,10 +4683,6 @@ from = "/fr/agenda/2000-06-16-juste-au-corps-de-la-peau-au-vetement/index.html"
 to = "/fr/agenda/2000/juste-au-corps-de-la-peau-au-vetement/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2025/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2025/"
-
-[[redirects]]
 from = "/fr/agenda/1998/pier-paolo-calzolar/index.html"
 to = "/fr/agenda/1998/pier-paolo-calzolari/"
 
@@ -4667,12 +4695,12 @@ from = "/en/agenda/2024-04-18-video-programme/index.html"
 to = "/en/agenda/2024/video-programme/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2018/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2018/"
-
-[[redirects]]
 from = "/fr/le-centre-dart/mediation/periscolaires-et-extra-scolaires/index.html"
 to = "/fr/mediation/periscolaires-et-centres-de-loisirs/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-1988/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-1988/"
 
 [[redirects]]
 from = "/fr/actualites/2025-01-24-les-performances-rebooteuses-pour-lexposition-pharmakonreboot-1/index.html"
@@ -4691,6 +4719,10 @@ from = "/fr/agenda/2017-05-20-performance-omega-nuit-europeenne-des-musees/index
 to = "/fr/agenda/2017/performance-omega-nuit-europeenne-des-musees/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2023/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2023/"
+
+[[redirects]]
 from = "/fr/agenda/2018-09-27-performance-et-symposium-sky-poems/index.html"
 to = "/fr/agenda/2018/performance-et-symposium-sky-poems/"
 
@@ -4701,10 +4733,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/clemence-estev
 [[redirects]]
 from = "/fr/agenda/2023-09-23-bataille-nocturne-johanna-rocard/index.html"
 to = "/fr/agenda/2023/batailles-nocturnes/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2005/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2005/"
 
 [[redirects]]
 from = "/fr/agenda/2012-04-06-the-dockers-museum/index.html"
@@ -4723,12 +4751,12 @@ from = "/fr/programmation/artistes-et-oeuvres-produites/bertille-bak/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/bertille-bak/"
 
 [[redirects]]
-from = "/fr/agenda/2024-02-09-concert-autres-mesures/index.html"
-to = "/fr/agenda/2024/concert-autres-mesures/"
+from = "/en/archives-of-la-criee/all-multiples/index.html"
+to = "/en/ressources/archives-of-la-criee/all-multiples/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2017/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2017/"
+from = "/fr/agenda/2024-02-09-concert-autres-mesures/index.html"
+to = "/fr/agenda/2024/concert-autres-mesures/"
 
 [[redirects]]
 from = "/en/agenda/2020-10-04-la-petite-fabrique/index.html"
@@ -4741,10 +4769,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jean-luc-moerm
 [[redirects]]
 from = "/fr/agenda/2017-05-13-visite-de-traverse-la-parole-du-geste/index.html"
 to = "/fr/agenda/2017/visite-de-traverse-la-parole-du-geste/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1991/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-1991/"
 
 [[redirects]]
 from = "/en/equipe/euridice-zaituna-kala/index.html"
@@ -4761,6 +4785,10 @@ to = "/fr/agenda/2017/alors-que-jecoutais-moi-aussi-david-eleanor-mariana-delia-
 [[redirects]]
 from = "/fr/auteurices-du-site/bernard-heidsieck/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/bernard-heidsieck/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/index.html"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/lucky-dragons/index.html"
@@ -4791,10 +4819,6 @@ from = "/fr/auteurices-du-site/dana-wyse/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/dana-wyse/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/"
-
-[[redirects]]
 from = "/en/authors-on-this-website/anne-charlotte-finel-1/index.html"
 to = "/en/artists-authors-curators-etc/anne-charlotte-finel-1/"
 
@@ -4815,6 +4839,10 @@ from = "/fr/auteurices-du-site/jimmie-durham/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jimmie-durham/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-editions/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/"
+
+[[redirects]]
 from = "/fr/ressources/ressources-pedagogiques-1/evariste-richer-avaler-les-cyclones-ressources-pedagogiques-1/index.html"
 to = "/fr/ressources/ressources-pedagogiques/evariste-richer-avaler-les-cyclones-ressources-pedagogiques-1/"
 
@@ -4829,10 +4857,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thibaut-aymoni
 [[redirects]]
 from = "/fr/auteurices-du-site/teo-betin/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/teo-betin/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2016/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2016/"
 
 [[redirects]]
 from = "/fr/agenda/2024-05-21-les-enfants-paysages/index.html"
@@ -4935,12 +4959,12 @@ from = "/fr/auteurices-du-site/audrey-pennachio-1/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/audrey-pennachio-1/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1990/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1990/"
-
-[[redirects]]
 from = "/fr/agenda/2011-09-07-european-and-international-cooperation/index.html"
 to = "/fr/agenda/2011/european-and-international-cooperation/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2026/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2026/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/annie-claustres/index.html"
@@ -4977,10 +5001,6 @@ to = "/fr/agenda/2017/performance/"
 [[redirects]]
 from = "/fr/agenda/2022-12-07-jennifer-aujame/index.html"
 to = "/fr/agenda/2022/visite-meditative/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2024/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2024/"
 
 [[redirects]]
 from = "/en/agenda/2024-04-18-video-programme-anne-charlotte-finel/index.html"
@@ -5028,7 +5048,7 @@ to = "/fr/agenda/2002/luci-loci-lanu/"
 
 [[redirects]]
 from = "/fr/ressources/archives-1/cycles-passes/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/"
 
 [[redirects]]
 from = "/en/agenda/2021-02-15-residency-and-twinning-aurelie-ferruel-florentine-guedon/index.html"
@@ -5063,10 +5083,6 @@ from = "/fr/agenda/2024-03-08-anne-charlotte-finel-residence-de-recherche-cratio
 to = "/fr/agenda/2024/residence-de-recherche-et-creation/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2024/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2024/"
-
-[[redirects]]
 from = "/fr/agenda/2021-06-30-concert-joakim-ahlund-et-jockum-nordstrom/index.html"
 to = "/fr/agenda/2021/concert-joakim-ahlund-et-jockum-nordstrom/"
 
@@ -5084,7 +5100,7 @@ to = "/fr/mediation/periscolaires-et-centres-de-loisirs/"
 
 [[redirects]]
 from = "/fr/ressources/archives-bon-contenu-mais-mauvaise-utilisation/index.html"
-to = "/fr/archives-de-la-criee/"
+to = "/fr/ressources/archives-de-la-criee/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/carole-roussopoulos/index.html"
@@ -5165,6 +5181,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/gianni-motti/"
 [[redirects]]
 from = "/fr/auteurices-du-site/seulgi-lee/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/seulgi-lee/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1990/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1990/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/tanguy-viel/index.html"
@@ -5267,20 +5287,12 @@ from = "/fr/auteurices-du-site/beatrice-didier/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/beatrice-didier/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2010/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2010/"
-
-[[redirects]]
 from = "/fr/agenda/exposition/index.html"
 to = "/fr/agenda/expositions-a-la-criee/"
 
 [[redirects]]
 from = "/fr/agenda/2010-01-01-espaces-museaux/index.html"
 to = "/fr/agenda/2010/espaces-museaux/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2004/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2004/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/ernest-t/index.html"
@@ -5317,10 +5329,6 @@ to = "/fr/agenda/2022/education-artistique-et-culturelle-echos-d-expos/"
 [[redirects]]
 from = "/fr/auteurices-du-site/joris-favennec/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/joris-favennec/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2021/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2021/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/vincent-gicquel/index.html"
@@ -5360,7 +5368,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/olivier-rp-dav
 
 [[redirects]]
 from = "/en/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/"
 
 [[redirects]]
 from = "/fr/agenda/2023-09-01-latelier-vivant/index.html"
@@ -5451,12 +5459,8 @@ from = "/fr/programmation/artistes-et-oeuvres-produites/thibaut-aymonin-contribu
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thibaut-aymonin-c/actualites/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2014/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2014/"
-
-[[redirects]]
 from = "/en/programmation/cycles/festina-lente-make-haste-slowly/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/festina-lente-make-haste-slowly/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/mary-beard/index.html"
@@ -5579,6 +5583,10 @@ from = "/fr/auteurices-du-site/kantuta-quiros/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/kantuta-quiros/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2001/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2001/"
+
+[[redirects]]
 from = "/fr/agenda/2019-09-21-le-plus-tot-cest-deux-jours-mieux/index.html"
 to = "/fr/agenda/2019/le-plus-tot-cest-deux-jours-mieux/"
 
@@ -5607,10 +5615,6 @@ from = "/fr/auteurices-du-site/clara-muller/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/clara-muller/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2000/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2000/"
-
-[[redirects]]
 from = "/fr/ressources/ressources-pedagogiques-1/anne-charlotte-finel-respiro-ressources-pedagogiques/index.html"
 to = "/fr/ressources/ressources-pedagogiques/anne-charlotte-finel-respiro-ressources-pedagogiques/"
 
@@ -5631,6 +5635,10 @@ from = "/fr/auteurices-du-site/pierre-damien-huygue/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/pierre-damien-huygue/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-thematic-cycles/cycle-courir-les-rues-battre-la-campagne-fendre-les-flots/index.html"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/cycle-courir-les-rues-battre-la-campagne-fendre-les-flots/"
+
+[[redirects]]
 from = "/fr/fichiers/2026/index.html"
 to = "/fr/fichiers/2026/bossut-etienne--a-la-criee-1779791815781-01mp3/"
 
@@ -5649,10 +5657,6 @@ to = "/fr/actualites/2022-11-08-echos-dexpo-1/"
 [[redirects]]
 from = "/fr/ressources-pedagogiques/index.html"
 to = "/fr/ressources/ressources-pedagogiques/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-alors-que-j-ecoutais-moi-aussi-felicia-atkinson-julien-bismuth-et-yann-serandour/"
 
 [[redirects]]
 from = "/fr/agenda/2011-05-06-stranger-than-paradise/index.html"
@@ -5751,10 +5755,6 @@ from = "/en/equipe/lea-muller/index.html"
 to = "/en/artists-authors-curators-etc/lea-muller/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2023/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2023/"
-
-[[redirects]]
 from = "/fr/agenda/2024-06-01-rasmus-myrup/index.html"
 to = "/fr/agenda/2024/salon-des-refuse-es/"
 
@@ -5816,7 +5816,7 @@ to = "/en/artists-authors-curators-etc/elvia-teotski/"
 
 [[redirects]]
 from = "/fr/ressources/archives-de-la-criee/tout-les-multiples/index.html"
-to = "/fr/archives-de-la-criee/tous-les-multiples/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-multiples/"
 
 [[redirects]]
 from = "/fr/ressources-pedagogiques/mathis-collins-mime-ressources-pedagogiques/index.html"
@@ -5875,8 +5875,8 @@ from = "/en/2026/pp-vincentgicquel-lacrieepdf/index.html"
 to = "/en/files/2026/pp-vincentgicquel-lacrieepdf/"
 
 [[redirects]]
-from = "/en/programmation/cycles/index.html"
-to = "/en/all-the-programme/current-cycle/"
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2007/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2007/"
 
 [[redirects]]
 from = "/fr/productions/2018-secrets/index.html"
@@ -5899,6 +5899,10 @@ from = "/fr/agenda/2024-01-25-gabrielle-manglou-les-merveilles/index.html"
 to = "/fr/agenda/2024/les-merveilles/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2025/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2025/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/carrie-mae-weems/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/carrie-mae-weems/"
 
@@ -5909,10 +5913,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/fred-sandback/
 [[redirects]]
 from = "/fr/auteurices-du-site/hubert-czerepok/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/hubert-czerepok/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2015/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2015/"
 
 [[redirects]]
 from = "/fr/agenda/2022-05-01-residence-bataille-noctures-johanna-rocard/index.html"
@@ -5927,20 +5927,12 @@ from = "/fr/agenda/2019-09-10-lea-benetou-yann-baizid-et-fanny-martel/index.html
 to = "/fr/agenda/2019/jeu-lizellba/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2016/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2016/"
-
-[[redirects]]
 from = "/fr/programmation/artistes-et-oeuvres-produites/rasmus-myrup/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/rasmus-myrup/"
 
 [[redirects]]
 from = "/fr/agenda/2001-09-14-echos-graphies/index.html"
 to = "/fr/agenda/2001/echos-graphies/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1989/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-1989/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/leroy-stevens/index.html"
@@ -5971,8 +5963,8 @@ from = "/fr/agenda/2003-04-03-sebastien-reuze/index.html"
 to = "/fr/agenda/2003/sebastien-reuze/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2021/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2021/"
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-1987/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1987/"
 
 [[redirects]]
 from = "/fr/programmation/oeuvres-produites/euridice-zaituna-kala/index.html"
@@ -5991,12 +5983,12 @@ from = "/fr/productions/1991-monographie-hubert-dupras/index.html"
 to = "/fr/productions/1991-monographie-hubert-duprat/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2020/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2020/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/lewis-watts/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/lewis-watts/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-2022/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-2022/"
 
 [[redirects]]
 from = "/fr/programmation/oeuvres-produites-202154561/thomas-gaugain/index.html"
@@ -6095,6 +6087,10 @@ from = "/fr/auteurices-du-site/richard-cherry-kearton/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/richard-cherry-kearton/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1992/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-1992/"
+
+[[redirects]]
 from = "/fr/programmation/oeuvres-produites/gabrielle-manglou/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/gabrielle-manglou/"
 
@@ -6121,6 +6117,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/fatma-zohra-za
 [[redirects]]
 from = "/fr/programmation/artistes-et-oeuvres-produites/julien-laforge/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/julien-laforge/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2021/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2021/"
 
 [[redirects]]
 from = "/fr/agenda/1996-02-15-local-hero/index.html"
@@ -6151,8 +6151,12 @@ from = "/fr/agenda/2021-07-07-la-chucoterie-lillico/index.html"
 to = "/fr/agenda/2021/la-chuchoterie/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1990/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-1990/"
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2005/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2005/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2010/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2010/"
 
 [[redirects]]
 from = "/fr/productions/2018-amie/index.html"
@@ -6189,10 +6193,6 @@ to = "/en/artists-authors-curators-etc/anne-charlotte-finel-1/"
 [[redirects]]
 from = "/fr/agenda/2023-09-30-bataille-nocturne-johanna-rocard/index.html"
 to = "/fr/agenda/2023/batailles-nocturnes/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-1986/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-1986/"
 
 [[redirects]]
 from = "/fr/vieux-trucs/oeuvres-produites-202154561/sophie-kaplan/index.html"
@@ -6291,6 +6291,10 @@ from = "/fr/productions/1990-monographie-1/index.html"
 to = "/fr/productions/1991-monographie-michel-aubry/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/index.html"
+to = "/fr/ressources/archives-de-la-criee/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/thierry-deshayes/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thierry-deshayes/"
 
@@ -6301,6 +6305,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/chantal-bideau
 [[redirects]]
 from = "/fr/agenda/2024-12-02-projection-rencontre-pacheu/index.html"
 to = "/fr/agenda/2024/projection-rencontre-pacheu/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2014/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2014/"
 
 [[redirects]]
 from = "/fr/agenda/2023-06-10-art-is-magic/index.html"
@@ -6329,10 +6337,6 @@ to = "/fr/agenda/2024/sombres-realites/"
 [[redirects]]
 from = "/fr/agenda/1997-06-25-le-temps-de-la-marquise-une-evocation-contemporaine-du-xviie-siecle/index.html"
 to = "/fr/agenda/1997/le-temps-de-la-marquise-une-evocation-contemporaine-du-xviie-siecle/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2002/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2002/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/patrick-bock/index.html"
@@ -6391,10 +6395,6 @@ from = "/fr/auteurices-du-site/michael-duncan/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/michael-duncan/"
 
 [[redirects]]
-from = "/en/all-the-programme/cycles/index.html"
-to = "/en/all-the-programme/current-cycle/"
-
-[[redirects]]
 from = "/fr/agenda/2002-03-21-campy-vampy-tacky/index.html"
 to = "/fr/agenda/2002/campy-vampy-tacky/"
 
@@ -6415,8 +6415,16 @@ from = "/fr/programmation/artistes/emilie-renard/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/emilie-renard/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2020/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2020/"
+
+[[redirects]]
 from = "/fr/ressources/archives/oeuvres-produites/2023-apocalypse-2023/index.html"
 to = "/fr/productions/2023-apocalypse/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-produced-works/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/"
 
 [[redirects]]
 from = "/en/equipe/bertille-bak/index.html"
@@ -6435,10 +6443,6 @@ from = "/en/artists-authors-curators-etc/yann-lestrat-1/index.html"
 to = "/en/artists-authors-curators-etc/yann-lestrat/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2019/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2019/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/gilian-wearning/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/gilian-wearning/"
 
@@ -6449,10 +6453,6 @@ to = "/en/artists-authors-curators-etc/"
 [[redirects]]
 from = "/fr/auteurices-du-site/gilles-amalvi/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/gilles-amalvi/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2006/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2006/"
 
 [[redirects]]
 from = "/en/agenda/2026/kesako-la-criee-2-1/index.html"
@@ -6491,6 +6491,10 @@ from = "/fr/agenda/1987-06-13-photographies-murs-peints/index.html"
 to = "/fr/agenda/1987/photographies-murs-peints/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2015/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2015/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/marie-ange-guilleminot/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/marie-ange-guilleminot/"
 
@@ -6504,7 +6508,7 @@ to = "/fr/actualites/2022-12-07-la-temporalite-comme-echappatoire/"
 
 [[redirects]]
 from = "/en/ressources/archives-1/all-editions/index.html"
-to = "/en/archives-of-la-criee/all-editions/"
+to = "/en/ressources/archives-of-la-criee/all-editions/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/thomas-tudoux/index.html"
@@ -6523,8 +6527,8 @@ from = "/fr/auteurices-du-site/veronique-aubouy/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/veronique-aubouy/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2021/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2021/"
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2017/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2017/"
 
 [[redirects]]
 from = "/en/authors-on-this-website/eugenie-zely/index.html"
@@ -6580,7 +6584,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thomas-gaugain
 
 [[redirects]]
 from = "/en/ressources/archives-1/all-thematic-cycles/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/"
+to = "/en/ressources/archives-of-la-criee/all-thematic-cycles/"
 
 [[redirects]]
 from = "/fr/agenda/2024-01-24-anne-charlotte-finel/index.html"
@@ -6627,6 +6631,10 @@ from = "/fr/auteurices-du-site/felicia-atkinson/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/felicia-atkinson/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2016/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2016/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/david-perreau/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/david-perreau/"
 
@@ -6659,8 +6667,12 @@ from = "/fr/auteurices-du-site/laurent-marissal/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/laurent-marissal/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-multiples/index.html"
-to = "/en/archives-of-la-criee/all-multiples/"
+from = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/index.html"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-festina-lente-hate-toi-lentement/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2025/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2025/"
 
 [[redirects]]
 from = "/fr/agenda/2009-12-11-des-ordres/index.html"
@@ -6715,8 +6727,8 @@ from = "/fr/productions/2012-identites-espaces-deplacements-democratie/index.htm
 to = "/fr/productions/2012-correspondances-identites-espaces-deplacements-democratie/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2003/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2003/"
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2005/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2005/"
 
 [[redirects]]
 from = "/en/agenda/2022-10-24-conversation-charbel-joseph-h-boutros-and-ismail-bahri/index.html"
@@ -6751,8 +6763,8 @@ from = "/fr/agenda/2021-02-15-la-ou-je-suis-la-d-ou-je-viens-la-ou-je-vais/index
 to = "/fr/agenda/2021/la-ou-je-suis-la-d-ou-je-viens-la-ou-je-vais/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-1989/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-1989/"
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2026/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2026/"
 
 [[redirects]]
 from = "/fr/vieux-trucs/oeuvres-produites-202154561/lea-muller/index.html"
@@ -6767,8 +6779,16 @@ from = "/fr/auteurices-du-site/claude-rutault/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/claude-rutault/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2022/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2022/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/lorraine-o-grady/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/lorraine-o-grady/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2024/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2024/"
 
 [[redirects]]
 from = "/fr/ressources/correspondances/parcours-correspondances-dans-les-coulisses-du-centre-dart-avec-lecole-elementaire-clemenceau/index.html"
@@ -6823,12 +6843,8 @@ from = "/fr/programmation/artistes-et-oeuvres-produites/judith-kakon/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/judith-kakon/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2020/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2020/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/index.html"
-to = "/en/archives-of-la-criee/all-editions/"
+from = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2021/index.html"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2021/"
 
 [[redirects]]
 from = "/en/2026/pr-sculpting-defpdf/index.html"
@@ -6859,6 +6875,10 @@ from = "/fr/agenda/2019-01-23-conference-lart-toute-une-histoire-1/index.html"
 to = "/fr/agenda/2019/conference-lart-toute-une-histoire-1/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2022/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2022/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/meriem-bennani/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/meriem-bennani/"
 
@@ -6885,10 +6905,6 @@ to = "/fr/productions/2011-divers-faits/"
 [[redirects]]
 from = "/fr/auteurices-du-site/amalia-pica/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/amalia-pica/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/tous-les-multiples/index.html"
-to = "/fr/archives-de-la-criee/tous-les-multiples/"
 
 [[redirects]]
 from = "/fr/productions/1990-monographie/index.html"
@@ -6933,10 +6949,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/emilie-renard/
 [[redirects]]
 from = "/fr/auteurices-du-site/mark-geffriaud/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/mark-geffriaud/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-1992/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-1992/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/julien-jeanne/index.html"
@@ -6999,10 +7011,6 @@ from = "/fr/ressources-pedagogiques/jockum-nordstrom-pour-ne-pas-dormir-ressourc
 to = "/fr/ressources/ressources-pedagogiques/jockum-nordstrom-pour-ne-pas-dormir-ressources-pedagogiques/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-2023/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-2023/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/marion-kueny/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/marion-kueny/"
 
@@ -7025,10 +7033,6 @@ to = "/fr/productions/2019-catwalk/"
 [[redirects]]
 from = "/fr/auteurices-du-site/fanny-martel-1/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/fanny-martel/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/"
 
 [[redirects]]
 from = "/en/2026/en-davidhorvitz-lacrieepdf/index.html"
@@ -7163,10 +7167,6 @@ from = "/en/agenda/2024-10-10-biomimetic-stories/index.html"
 to = "/en/agenda/2024/biomimetic-stories/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/"
-
-[[redirects]]
 from = "/fr/agenda/2023-07-05-ecoute-musicale-racontee-music-is-magic/index.html"
 to = "/fr/agenda/2023/ecoute-musicale-racontee-music-is-magic/"
 
@@ -7227,6 +7227,14 @@ from = "/fr/agenda/2019-10-13-territoires-extra-amarrer-a-l-ombre/index.html"
 to = "/fr/agenda/2019/territoires-extra-amarrer-a-l-ombre/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2019/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2019/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2020/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2020/"
+
+[[redirects]]
 from = "/fr/agenda/2021-12-11-marc-dufumier-orane-bert-adrien-aras-et-elvia-teotski/index.html"
 to = "/fr/agenda/2021/conference-dialogue-avec-les-criquets/"
 
@@ -7249,6 +7257,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/emmanuelle-vil
 [[redirects]]
 from = "/fr/artistes/sophie-kaplan/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/sophie-kaplan/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-2024/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-2024/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/svetlana-kitto/index.html"
@@ -7324,7 +7336,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/joanna-zielins
 
 [[redirects]]
 from = "/en/ressources/archives-of-la-criee/all-produced-works/oeuvres-produites-en-2022/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2022/"
+to = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2022/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/khaled-belaid/index.html"
@@ -7337,10 +7349,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/benjamin-river
 [[redirects]]
 from = "/en/projects/2025-meubles-a-voeux-2/index.html"
 to = "/en/projects/2025-meubles-a-voeux-wishing-furniture-2/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-2022/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-2022/"
 
 [[redirects]]
 from = "/fr/programmation/oeuvres-produites-202154561/thibaut-aymonin-contributeur/index.html"
@@ -7368,11 +7376,15 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/didier-bay/"
 
 [[redirects]]
 from = "/fr/ressources/archives/cycles-passes/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/"
 
 [[redirects]]
 from = "/fr/agenda/2024-06-14-visite-descriptive-et-tactile-1/index.html"
 to = "/fr/agenda/2025/visite-descriptive-et-tactile-euridice-zaituna-kala/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/tous-les-multiples/index.html"
+to = "/fr/ressources/archives-de-la-criee/tous-les-multiples/"
 
 [[redirects]]
 from = "/fr/actualites/2024-04-05-materiaux/index.html"
@@ -7411,14 +7423,6 @@ from = "/fr/auteurices-du-site/sandrine-wymann/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/sandrine-wymann/"
 
 [[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-thematic-cycles/index.html"
-to = "/en/archives-of-la-criee/all-thematic-cycles/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2013/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2013/"
-
-[[redirects]]
 from = "/fr/productions/2023-every-age-has-its-own-fascism-chaque-epoque-a-son-facisme-2019-rennes-version-2023/index.html"
 to = "/fr/productions/2023-chaque-epoque-a-son-facisme/"
 
@@ -7437,10 +7441,6 @@ to = "/fr/productions/2025-pharmakon-reboot-voeux-de-guerison/"
 [[redirects]]
 from = "/fr/auteurices-du-site/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2023/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2023/"
 
 [[redirects]]
 from = "/fr/julien-laforge-les-gestes-vernaculaires-a-la-godille-ressources-pedagogiques/index.html"
@@ -7491,12 +7491,20 @@ from = "/fr/agenda/1987-12-18-patrick-talouarn/index.html"
 to = "/fr/agenda/1987/patrick-talouarn/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2009/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2009/"
+
+[[redirects]]
 from = "/fr/personnes/equipe-editoriale/index.html"
 to = "/fr/equipe-editoriale/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/jeremy-deller/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jeremy-deller/"
+
+[[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2016/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2016/"
 
 [[redirects]]
 from = "/fr/agenda/2021-06-27-line-simon-1/index.html"
@@ -7525,6 +7533,10 @@ to = "/en/agenda/2022/residency-territoires-extra-helene-bertin-valentine-gardie
 [[redirects]]
 from = "/fr/agenda/2021-06-27-ateliers-en-famille-la-petite-fabrique/index.html"
 to = "/fr/agenda/2021/ateliers-en-famille-la-petite-fabrique/"
+
+[[redirects]]
+from = "/en/archives-of-la-criee/index.html"
+to = "/en/ressources/archives-of-la-criee/"
 
 [[redirects]]
 from = "/fr/ressources/les-correspondants/isabelle-arthuis-fantaisies-les-correspondants/index.html"
@@ -7560,7 +7572,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/julien-laforge
 
 [[redirects]]
 from = "/fr/toutes-les-archives-sonores/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-archives-sonores/"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-archives-sonores/"
 
 [[redirects]]
 from = "/en/agenda/2021-01-14-lecture-conference-performance-parole-parole-parole/index.html"
@@ -7585,14 +7597,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/evariste-riche
 [[redirects]]
 from = "/fr/agenda/2020-01-25-rayon-vert-concert-festival-autres-mesures/index.html"
 to = "/fr/agenda/2020/rayon-vert-concert-festival-autres-mesures/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-2024/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-2024/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2013/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2013/"
 
 [[redirects]]
 from = "/fr/agenda/2022-01-22-dark-en-ciel/index.html"
@@ -7631,6 +7635,10 @@ from = "/fr/agenda/2022-02-22-compagnonage-action-culturelle-au-cours-des-expos/
 to = "/fr/agenda/2022/compagnonage-action-culturelle-au-cours-des-expos/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/index.html"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/"
+
+[[redirects]]
 from = "/fr/actualites/2024-04-05-ecritures-mobiles/index.html"
 to = "/fr/actualites/2022-11-14-ecritures-mobiles/"
 
@@ -7667,10 +7675,6 @@ from = "/fr/agenda/2022-05-21-le-cantique-des-oiseaux-katia-kameli/index.html"
 to = "/fr/agenda/2022/le-cantique-des-oiseaux/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2009/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2009/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/marcel-broodthaers/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/marcel-broodthaers/"
 
@@ -7699,6 +7703,10 @@ from = "/en/2026/livret-visite-charbel-boutros-lastversion2pdf/index.html"
 to = "/en/files/2026/livret-visite-charbel-boutros-lastversion2pdf/"
 
 [[redirects]]
+from = "/en/archives-of-la-criee/all-editions/editions-1992/index.html"
+to = "/en/ressources/archives-of-la-criee/all-editions/editions-1992/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/jean-christophe-bailly/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jean-christophe-bailly/"
 
@@ -7709,18 +7717,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/matthieu-goune
 [[redirects]]
 from = "/fr/auteurices-du-site/raphaele-jeune/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/raphaele-jeune/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2023/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-editions/editions-2023/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-produced-works/artwork-produced-in-2026/index.html"
-to = "/en/archives-of-la-criee/all-produced-works/artwork-produced-in-2026/"
-
-[[redirects]]
-from = "/fr/ressources/archives-de-la-criee/index.html"
-to = "/fr/archives-de-la-criee/"
 
 [[redirects]]
 from = "/en/art-mediation/periscolaires-et-centre-de-loisirs/index.html"
@@ -7759,6 +7755,10 @@ from = "/fr/agenda/2022-05-05-les-gestes-vernaculaires-a-la-godille/index.html"
 to = "/fr/agenda/2022/les-gestes-vernaculaires-a-la-godille/"
 
 [[redirects]]
+from = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2022/index.html"
+to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2022/"
+
+[[redirects]]
 from = "/en/agenda/2023-03-01-research-residency-ilots-ekspo/index.html"
 to = "/en/agenda/2023/research-residency-ilots-ekspo/"
 
@@ -7787,10 +7787,6 @@ from = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thibaut-aymo
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thibaut-aymonin-c/actualites/"
 
 [[redirects]]
-from = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2026/index.html"
-to = "/fr/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-produites-en-2026/"
-
-[[redirects]]
 from = "/en/agenda/2025/territoires-extra-ceramique-on-tour-1/index.html"
 to = "/en/agenda/2026/territoires-extra-impressions-multiples/"
 
@@ -7808,7 +7804,7 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thibaut-aymoni
 
 [[redirects]]
 from = "/fr/ressources/archives-1/cycles-passes/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/index.html"
-to = "/fr/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/"
+to = "/fr/ressources/archives-de-la-criee/tous-les-cycles-thematiques/cycle-thematique-courir-les-rues-battre-la-campagne-fendre-les-flots/"
 
 [[redirects]]
 from = "/fr/programmation/artistes/euridice-zaituna-kala/index.html"
@@ -7897,10 +7893,6 @@ to = "/fr/agenda/2024/sombres-realites/"
 [[redirects]]
 from = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/emma-flippon/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/emma-flippon-1/"
-
-[[redirects]]
-from = "/en/ressources/archives-of-la-criee/all-editions/editions-1991/index.html"
-to = "/en/archives-of-la-criee/all-editions/editions-1991/"
 
 [[redirects]]
 from = "/fr/agenda/2022-12-07-visite-meditative-jennifer-aujame/index.html"
