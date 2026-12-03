@@ -947,6 +947,10 @@ from = "/fr/auteurices-du-site/dominique-ghesquiere/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/dominique-ghesquiere/"
 
 [[redirects]]
+from = "/fr/agenda/2001/rencontre-avec-lartiste-emmanuelle-vaqueau/index.html"
+to = "/fr/agenda/2001/rencontre-avec-emmanuelle-vequeau/"
+
+[[redirects]]
 from = "/fr/agenda/2009-09-21-nosotros-no-sabiamos/index.html"
 to = "/fr/agenda/2009/nosotros-no-sabiamos/"
 
@@ -3951,10 +3955,6 @@ from = "/fr/agenda/2009-02-01-des-vues/index.html"
 to = "/fr/agenda/2009/des-vues/"
 
 [[redirects]]
-from = "/fr/agenda/2001/conference-1/index.html"
-to = "/fr/agenda/2001/conference/"
-
-[[redirects]]
 from = "/en/art-mediation/contact-mediation/index.html"
 to = "/en/art-education/contact-mediation/"
 
@@ -4521,6 +4521,10 @@ to = "/en/artists-authors-curators-etc/teo-betin/"
 [[redirects]]
 from = "/fr/agenda/2025/territoires-extra9-ceramique-on-tour/index.html"
 to = "/fr/agenda/2025/territoires-extra-ceramique-on-tour/"
+
+[[redirects]]
+from = "/fr/agenda/2001/mise-en-jeu-dispositif-eau-5/index.html"
+to = "/fr/agenda/2001/mise-en-jeu-dispositif-nourriture/"
 
 [[redirects]]
 from = "/fr/agenda/2017-10-01-workshop-professionnelles-de-la-vie-quotidienne/index.html"
@@ -5455,6 +5459,10 @@ from = "/fr/agenda/1999/franz-erhard-walthe/index.html"
 to = "/fr/agenda/1999/franz-erhard-walther/"
 
 [[redirects]]
+from = "/fr/agenda/2001/mise-en-jeu-dispositif-eau-7/index.html"
+to = "/fr/agenda/2001/mise-en-jeu-dispositif-nourriture-2/"
+
+[[redirects]]
 from = "/fr/programmation/artistes-et-oeuvres-produites/thibaut-aymonin-contributeur/actualites/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thibaut-aymonin-c/actualites/"
 
@@ -5887,6 +5895,10 @@ from = "/en/agenda/2024-03-08-anne-charlotte-finel-research-and-creation-residen
 to = "/en/agenda/2024/anne-charlotte-finel-research-and-creation-residency/"
 
 [[redirects]]
+from = "/fr/agenda/2001/rencontre-avec-les-artistes-anne-durez-thierry-fontaine-christophe-pichob-herve-thoby/index.html"
+to = "/fr/agenda/2001/rencontre-avec-les-artistes-anne-durez-thierry-fontaine-christophe-pichon-herve-thoby/"
+
+[[redirects]]
 from = "/fr/agenda/2019-05-18-rayon-vert-performance-sonore-tes-chansons/index.html"
 to = "/fr/agenda/2019/rayon-vert-performance-sonore-tes-chansons/"
 
@@ -6305,6 +6317,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/chantal-bideau
 [[redirects]]
 from = "/fr/agenda/2024-12-02-projection-rencontre-pacheu/index.html"
 to = "/fr/agenda/2024/projection-rencontre-pacheu/"
+
+[[redirects]]
+from = "/fr/agenda/2001/mise-en-jeu-dispositif-eau-6/index.html"
+to = "/fr/agenda/2001/mise-en-jeu-dispositif-nourriture-1/"
 
 [[redirects]]
 from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2014/index.html"
@@ -7283,6 +7299,10 @@ from = "/fr/agenda/2025-02-07-la-criee-est-en-montage/index.html"
 to = "/fr/agenda/2026/la-criee-est-en-montage/"
 
 [[redirects]]
+from = "/fr/agenda/2001/copie-de-mise-en-jeu-dispositif-eau/index.html"
+to = "/fr/agenda/2001/mise-en-jeu-dispositif-eau-1/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/alun-williams/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/alun-williams/"
 
@@ -7401,6 +7421,10 @@ to = "/fr/productions/oeuvres/"
 [[redirects]]
 from = "/fr/agenda/2020-07-01-territoire-extra-le-pays-residense/index.html"
 to = "/fr/agenda/2020/territoires-extra-le-pays/"
+
+[[redirects]]
+from = "/fr/agenda/2002/performance-musicale-et-rencontre-avec-dj-terre-thaellitz/index.html"
+to = "/fr/agenda/2002/performance-musicale-et-rencontre-avec-dj-terre-thaemlitz/"
 
 [[redirects]]
 from = "/fr/agenda/1999-11-06-ex-change/index.html"
