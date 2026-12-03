@@ -27,7 +27,7 @@ search:
     Rencontre avec Alain Buffard et Larys Frogier Alain Buffard et Larys Frogier
 
   body: >-
-    <p>Artistes  </p>
+    <p>Artistes  <br> Pour aller plus loin  </p>
 
 date: "2002-03-23T15:15:00+01:00"
 dates:
@@ -96,7 +96,7 @@ breadcrumbs:
 design:
   full_width: false
   toc:
-    present: false
+    present: true
     offcanvas: false
 
 current_time_slot:
@@ -147,7 +147,7 @@ meta_description: >-
 header_cta:
 
 contents_reading_time:
-  seconds: 0
+  seconds: 1
   text: >-
     moins d'une minute
 contents:
@@ -203,6 +203,64 @@ contents:
 
       quantity: 2
 
+
+  - kind: block
+    template: title
+    title: >-
+      Pour aller plus loin
+    slug: >-
+      pour-aller-plus-loin
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          Pour aller plus loin
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: agenda
+
+
+    ranks:
+      base: 3
+      children: 3
+    top:
+      active: false
+
+    data:
+      mode: selection
+      kinds:
+        parent: false
+        child: true
+        recurring: true
+      options:
+        categories: false
+        dates: true
+        image: true
+        subtitle: true
+        summary: true
+        status: false
+
+      layout: grid
+
+
+      title_link: ""
+      events:
+        - permalink: "/fr/agenda/2002/campy-vampy-tacky/"
+          path: "/events/2002/03/21-campy-vampy-tacky"
+          slug: "campy-vampy-tacky"
+          file: "content/fr/events/2002/03/21-campy-vampy-tacky.html"
+          name: >-
+            Campy Vampy Tacky
+
+      quantity: 1
 
 
 ---
