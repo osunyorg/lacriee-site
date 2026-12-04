@@ -6423,6 +6423,10 @@ from = "/en/agenda/2022-12-07-crosspiece-meditation-visit-jennifer-aujame/index.
 to = "/en/agenda/2022/crosspiece-meditation-visit-jennifer-aujame/"
 
 [[redirects]]
+from = "/en/projects/2010-spectres/index.html"
+to = "/en/projects/2011-spectres/"
+
+[[redirects]]
 from = "/fr/mediation/periscolaires-et-extra-scolaires/index.html"
 to = "/fr/mediation/periscolaires-et-centres-de-loisirs/"
 
@@ -7557,6 +7561,10 @@ to = "/en/agenda/2022/residency-territoires-extra-helene-bertin-valentine-gardie
 [[redirects]]
 from = "/fr/agenda/2021-06-27-ateliers-en-famille-la-petite-fabrique/index.html"
 to = "/fr/agenda/2021/ateliers-en-famille-la-petite-fabrique/"
+
+[[redirects]]
+from = "/fr/productions/2010-spectres/index.html"
+to = "/fr/productions/2011-spectres/"
 
 [[redirects]]
 from = "/en/archives-of-la-criee/index.html"
