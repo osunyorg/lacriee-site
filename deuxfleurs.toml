@@ -751,6 +751,10 @@ from = "/fr/auteurices-du-site/david-zerah/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/david-zerah/"
 
 [[redirects]]
+from = "/en/projects/2001-peintures-serie-n-66-serie-n-166/index.html"
+to = "/en/projects/2002-peintures-serie-n-66-serie-n-166/"
+
+[[redirects]]
 from = "/en/2026/pp-mathiscollins-lacrieepdf/index.html"
 to = "/en/files/2026/pp-mathiscollins-lacrieepdf/"
 
@@ -1419,6 +1423,10 @@ from = "/fr/productions/2017-siham-hafida/index.html"
 to = "/fr/productions/2018-siham-hafida/"
 
 [[redirects]]
+from = "/fr/productions/2001-deplacements/index.html"
+to = "/fr/productions/2000-deplacements/"
+
+[[redirects]]
 from = "/fr/productions/2018-i-m-following-you/index.html"
 to = "/fr/productions/2017-i-m-following-you/"
 
@@ -1840,7 +1848,7 @@ to = "/en/agenda/2024/rejouer-la-criee/"
 
 [[redirects]]
 from = "/fr/productions/2002-deplacements/index.html"
-to = "/fr/productions/2001-deplacements/"
+to = "/fr/productions/2000-deplacements/"
 
 [[redirects]]
 from = "/fr/agenda/2014-06-05-one-thing-after-another/index.html"
@@ -6191,6 +6199,10 @@ from = "/en/all-the-programme/current-cycle/festina-lente-make-haste-slowly/edit
 to = "/en/editors/"
 
 [[redirects]]
+from = "/fr/productions/2001-peintures-serie-n-66-serie-n-166/index.html"
+to = "/fr/productions/2002-peintures-serie-n-66-serie-n-166/"
+
+[[redirects]]
 from = "/fr/agenda/1986-07-03-un-aspect-des-collections-du-frac-bretagne/index.html"
 to = "/fr/agenda/1986/un-aspect-des-collections-du-frac-bretagne/"
 
@@ -6613,6 +6625,10 @@ to = "/fr/agenda/2024/respiro/"
 [[redirects]]
 from = "/fr/auteurices-du-site/jessica-warboys/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/jessica-warboys/"
+
+[[redirects]]
+from = "/en/projects/2001-deplacements/index.html"
+to = "/en/projects/2000-deplacements/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/marjoleine-boonstra/index.html"
@@ -7805,6 +7821,10 @@ to = "/fr/agenda/2012/3e-edition-des-ateliers-de-rennes-biennale-dart-contempora
 [[redirects]]
 from = "/fr/auteurices-du-site/colin-sackett-ed/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/colin-sackett-ed/"
+
+[[redirects]]
+from = "/fr/agenda/2000/self-unfinished/index.html"
+to = "/fr/agenda/2000/performance-self-unfinished/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/paola-pivi/index.html"
