@@ -687,6 +687,10 @@ from = "/fr/vieux-trucs/oeuvres-produites-202154561/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/"
 
 [[redirects]]
+from = "/fr/productions/2006-cineparc/index.html"
+to = "/fr/productions/2010-cineparc/"
+
+[[redirects]]
 from = "/fr/agenda/dans-les-murs/index.html"
 to = "/fr/agenda/rendez-vous-et-evenements/a-la-criee/"
 
@@ -2783,6 +2787,10 @@ from = "/fr/agenda/2018-03-19-alors-que-jecoutais-moi-aussi-nyla/index.html"
 to = "/fr/agenda/2018/alors-que-jecoutais-moi-aussi-nyla/"
 
 [[redirects]]
+from = "/en/projects/2005-untitled-kiss-me-i-m/index.html"
+to = "/en/projects/2006-untitled-kiss-me-i-m/"
+
+[[redirects]]
 from = "/en/agenda/2023-05-13-performances-and-radio-tell-me-1/index.html"
 to = "/en/agenda/2023/performances-and-radio-tell-me-1/"
 
@@ -3025,6 +3033,10 @@ to = "/fr/agenda/2020/lectures-conference-performance-paroles-paroles-paroles/"
 [[redirects]]
 from = "/fr/auteurices-du-site/vlad-nanca/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/vlad-nanca/"
+
+[[redirects]]
+from = "/fr/productions/2005-untitled-kiss-me-i-m/index.html"
+to = "/fr/productions/2006-untitled-kiss-me-i-m/"
 
 [[redirects]]
 from = "/fr/agenda/2023-11-22-arpentage-1/index.html"
@@ -3861,6 +3873,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/angelique-leca
 [[redirects]]
 from = "/fr/auteurices-du-site/odile-lemee/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/odile-lemee/"
+
+[[redirects]]
+from = "/en/projects/2004-let-us-speak-now/index.html"
+to = "/en/projects/2006-let-us-speak-now/"
 
 [[redirects]]
 from = "/en/artists-authors-curators-etc/martine-chemana-1/index.html"
@@ -6003,6 +6019,10 @@ from = "/fr/productions/1991-monographie-hubert-dupras/index.html"
 to = "/fr/productions/1991-monographie-hubert-duprat/"
 
 [[redirects]]
+from = "/fr/productions/2004-let-us-speak-now/index.html"
+to = "/fr/productions/2006-let-us-speak-now/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/lewis-watts/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/lewis-watts/"
 
@@ -7553,6 +7573,10 @@ to = "/fr/ressources/archives-de-la-criee/toutes-les-editions/editions-2016/"
 [[redirects]]
 from = "/fr/agenda/2021-06-27-line-simon-1/index.html"
 to = "/fr/agenda/2021/ateliers-en-famille-la-petite-fabrique/"
+
+[[redirects]]
+from = "/en/projects/2006-cineparc/index.html"
+to = "/en/projects/2010-cineparc/"
 
 [[redirects]]
 from = "/fr/projets/2023-cercle-de-cues-5-2023/index.html"
