@@ -27,7 +27,7 @@ search:
     Autour de l'oeuvre de Sébastien Reuzé Sébastien Reuzé
 
   body: >-
-    <p>Artiste  </p>
+    <p>Artiste  <br> Pour aller plus loin  </p>
 
 date: "2003-04-19T15:30:00+02:00"
 dates:
@@ -80,7 +80,7 @@ taxonomies:
         slug: "rendez-vous-et-evenements/a-la-criee"
         file: "content/fr/events_categories/rendez-vous-et-evenements/a-la-criee/_index.html"
         name: >-
-          à La Criée
+          Rendez-vous et événements à La Criée
 
 
 breadcrumbs:
@@ -147,7 +147,7 @@ meta_description: >-
 header_cta:
 
 contents_reading_time:
-  seconds: 0
+  seconds: 1
   text: >-
     moins d'une minute
 contents:
@@ -199,6 +199,63 @@ contents:
       quantity: 1
 
 
+  - kind: block
+    template: title
+    title: >-
+      Pour aller plus loin
+    slug: >-
+      pour-aller-plus-loin
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          Pour aller plus loin
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: agenda
+
+
+    ranks:
+      base: 3
+      children: 3
+    top:
+      active: false
+
+    data:
+      mode: selection
+      kinds:
+        parent: false
+        child: true
+        recurring: true
+      options:
+        categories: false
+        dates: true
+        image: true
+        subtitle: true
+        summary: true
+        status: false
+
+      layout: grid
+
+
+      title_link: ""
+      events:
+        - permalink: "/fr/agenda/2003/sebastien-reuze/"
+          path: "/events/2003/04/03-sebastien-reuze"
+          slug: "sebastien-reuze"
+          file: "content/fr/events/2003/04/03-sebastien-reuze.html"
+          name: >-
+            Sébastien Reuzé
+
+      quantity: 1
 
 
 ---
