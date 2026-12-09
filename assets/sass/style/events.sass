@@ -78,6 +78,14 @@
                     .event-description
                         margin-bottom: $spacing-3
 
+        @include media-breakpoint-up(desktop)
+            .event
+                .event-schedule
+                    flex-direction: column
+                    gap: $spacing-1
+                    .event-hours
+                        font-size: var(--h4-size) !important
+
         @include media-breakpoint-down(desktop)
             .event
                 .event-content
@@ -90,6 +98,8 @@
                     .event-categories
                         order: -1
                     .event-schedule
+                        flex-direction: column
+                        gap: $spacing-1
                         margin: space(4) 0
 
     &--agenda

@@ -54,27 +54,28 @@
                 width: columns(3)
 
 .projects
+    .project-categories
+        border-bottom: 1px solid var(--color-text)
+        border-top: 1px solid var(--color-text)
+        padding-bottom: $spacing-1
+        padding-top: $spacing-1
+        margin-top: 0 !important
+        width: fit-content
+        a
+            @include small
+            text-decoration: none !important
+        li + li::before
+            @include icon-site(outline)
+            font-size: pxToRem(22)
+            vertical-align: middle
+
+            @include media-breakpoint-down(desktop)
+                font-size: pxToRem(20)
     &--list
         .project-meta
             flex-direction: column
             time
                 color: var(--color-text)
-        .project-categories
-            border-bottom: 1px solid var(--color-text)
-            border-top: 1px solid var(--color-text)
-            padding-bottom: $spacing-1
-            padding-top: $spacing-1
-            margin-top: 0 !important
-            a
-                @include small
-                text-decoration: none !important
-            li + li::before
-                @include icon-site(outline)
-                font-size: pxToRem(22)
-                vertical-align: middle
-
-                @include media-breakpoint-down(desktop)
-                    font-size: pxToRem(20)
 
         @include media-breakpoint-down(desktop)
             .project-categories
