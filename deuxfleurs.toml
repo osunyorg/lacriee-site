@@ -1711,6 +1711,10 @@ from = "/fr/programmation/cycle-thematique-festina-lente-hate-toi-lentement/equi
 to = "/fr/equipe-editoriale/"
 
 [[redirects]]
+from = "/en/projects/2019-ing-tukuli-b-i-b-l-ngaiset-m-k-t-w-la-tu-peux-cacher-ton-regard-mais-tu-ne-peux-pas-cacher-celui-des/index.html"
+to = "/en/projects/2020-ing-tukuli-b-i-b-l-ngaiset-m-k-t-w-la-tu-peux-cacher-ton-regard-mais-tu-ne-peux-pas-cacher-celui-des/"
+
+[[redirects]]
 from = "/fr/auteurices-du-site/francois-j-bonnet/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/francois-j-bonnet/"
 
@@ -1865,6 +1869,10 @@ to = "/fr/ressources/archives-de-la-criee/toutes-les-oeuvres-produites/oeuvres-p
 [[redirects]]
 from = "/fr/auteurices-du-site/boogie/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/boogie/"
+
+[[redirects]]
+from = "/fr/productions/2019-ka-kun-kolo-di-mama-nika-n-kun-min-na-on-lui-confie-la-tete-mais-on-lui-retire-la-langue/index.html"
+to = "/fr/productions/2020-ka-kun-kolo-di-mama-nika-n-kun-min-na-on-lui-confie-la-tete-mais-on-lui-retire-la-langue/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/daniel-muzyczuk/index.html"
@@ -4683,6 +4691,10 @@ from = "/fr/mediation-1/index.html"
 to = "/fr/mediation/"
 
 [[redirects]]
+from = "/fr/productions/2019-ing-tukuli-b-i-b-l-ngaiset-m-k-t-w-la-tu-peux-cacher-ton-regard-mais-tu-ne-peux-pas-cacher-celui-des/index.html"
+to = "/fr/productions/2020-ing-tukuli-b-i-b-l-ngaiset-m-k-t-w-la-tu-peux-cacher-ton-regard-mais-tu-ne-peux-pas-cacher-celui-des/"
+
+[[redirects]]
 from = "/en/agenda/2024-06-14-descriptive-and-tactile-tour/index.html"
 to = "/en/agenda/2024/descriptive-and-tactile-tour/"
 
@@ -5329,6 +5341,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/ernest-t/"
 [[redirects]]
 from = "/en/agenda/2024-02-23-screening-camping-du-lac/index.html"
 to = "/en/agenda/2024/screening-camping-du-lac/"
+
+[[redirects]]
+from = "/en/projects/2019-ka-kun-kolo-di-mama-nika-n-kun-min-na-on-lui-confie-la-tete-mais-on-lui-retire-la-langue/index.html"
+to = "/en/projects/2020-ka-kun-kolo-di-mama-nika-n-kun-min-na-on-lui-confie-la-tete-mais-on-lui-retire-la-langue/"
 
 [[redirects]]
 from = "/fr/agenda/projet-de-recherche/index.html"
