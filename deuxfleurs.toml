@@ -692,7 +692,7 @@ to = "/fr/productions/2010-cineparc/"
 
 [[redirects]]
 from = "/fr/agenda/dans-les-murs/index.html"
-to = "/fr/agenda/rendez-vous-et-evenements/a-la-criee/"
+to = "/fr/agenda/a-la-criee/"
 
 [[redirects]]
 from = "/fr/archives-de-la-criee/toutes-les-editions/editions-2023/index.html"
@@ -1561,10 +1561,6 @@ to = "/fr/agenda/2021/conference-dialogue-avec-les-criquets/"
 [[redirects]]
 from = "/fr/productions/2018-audio-book/index.html"
 to = "/fr/productions/2017-audio-book/"
-
-[[redirects]]
-from = "/en/agenda/at-the-art-center-1/index.html"
-to = "/en/agenda/events-1/at-the-art-center-1/"
 
 [[redirects]]
 from = "/fr/programmation/artistes/thibaut-aymonin/index.html"
@@ -2709,6 +2705,10 @@ to = "/en/agenda/2024/sombres-realites/"
 [[redirects]]
 from = "/fr/auteurices-du-site/sara-magenheimer/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/sara-magenheimer/"
+
+[[redirects]]
+from = "/fr/agenda/rendez-vous-et-evenements/a-la-criee/index.html"
+to = "/fr/agenda/a-la-criee/"
 
 [[redirects]]
 from = "/fr/ressources/les-correspondants/jeremy-deller-art-is-magic-les-correspondants/index.html"
@@ -4137,6 +4137,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/minia-biabiany
 [[redirects]]
 from = "/fr/agenda/2011-01-01-workshop-des-corps-en-decor/index.html"
 to = "/fr/agenda/2011/workshop-des-corps-en-decor/"
+
+[[redirects]]
+from = "/en/agenda/events-1/at-the-art-center-1/index.html"
+to = "/en/agenda/at-the-art-center-1/"
 
 [[redirects]]
 from = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/matthieu-laurette-laurette/index.html"
@@ -6905,10 +6909,6 @@ to = "/fr/agenda/2003/ugo-rondinone/"
 [[redirects]]
 from = "/fr/vieux-trucs/oeuvres-produites-202154561/lotte-arndt/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/lotte-arndt/"
-
-[[redirects]]
-from = "/fr/agenda/a-la-criee/index.html"
-to = "/fr/agenda/rendez-vous-et-evenements/a-la-criee/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/tessa-giblin/index.html"
