@@ -1563,6 +1563,10 @@ from = "/fr/productions/2018-audio-book/index.html"
 to = "/fr/productions/2017-audio-book/"
 
 [[redirects]]
+from = "/en/agenda/at-the-art-center-1/index.html"
+to = "/en/agenda/events-1/at-the-art-center-1/"
+
+[[redirects]]
 from = "/fr/programmation/artistes/thibaut-aymonin/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/thibaut-aymonin/"
 
@@ -1605,6 +1609,10 @@ to = "/fr/agenda/2010/correspondances-impressions/"
 [[redirects]]
 from = "/fr/auteurices-du-site/virginie-jourdain/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/virginie-jourdain/"
+
+[[redirects]]
+from = "/en/agenda/events-1/outside-the-walls/index.html"
+to = "/en/agenda/outside-the-walls/"
 
 [[redirects]]
 from = "/en/art-mediation/presentation/index.html"
@@ -1709,6 +1717,10 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/ariane-michel/
 [[redirects]]
 from = "/fr/programmation/cycle-thematique-festina-lente-hate-toi-lentement/equipe-editoriale/index.html"
 to = "/fr/equipe-editoriale/"
+
+[[redirects]]
+from = "/fr/agenda/rendez-vous-et-evenements/hors-les-murs/index.html"
+to = "/fr/agenda/hors-les-murs/"
 
 [[redirects]]
 from = "/en/projects/2019-ing-tukuli-b-i-b-l-ngaiset-m-k-t-w-la-tu-peux-cacher-ton-regard-mais-tu-ne-peux-pas-cacher-celui-des/index.html"
@@ -2329,10 +2341,6 @@ to = "/fr/ressources/correspondances/gabrielle-manglou-les-merveilles-les-corres
 [[redirects]]
 from = "/fr/agenda/2001-02-16-tout-est-politique/index.html"
 to = "/fr/agenda/2001/tout-est-politique/"
-
-[[redirects]]
-from = "/en/agenda/outside-the-walls/index.html"
-to = "/en/agenda/events-1/outside-the-walls/"
 
 [[redirects]]
 from = "/fr/agenda/2021-10-17-la-petite-fabrique-2/index.html"
@@ -3349,10 +3357,6 @@ to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/anne-cecile-pa
 [[redirects]]
 from = "/fr/agenda/1997-10-18-histoires-et-fictions-peintures-recentes/index.html"
 to = "/fr/agenda/1997/histoires-et-fictions-peintures-recentes/"
-
-[[redirects]]
-from = "/fr/agenda/hors-les-murs/index.html"
-to = "/fr/agenda/rendez-vous-et-evenements/hors-les-murs/"
 
 [[redirects]]
 from = "/en/all-the-programme/cycles/festina-lente-make-haste-slowly/index.html"
@@ -5243,10 +5247,6 @@ from = "/fr/auteurices-du-site/herve-telemaque/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/herve-telemaque/"
 
 [[redirects]]
-from = "/fr/agenda/a-la-criee/index.html"
-to = "/fr/agenda/rendez-vous-et-evenements/a-la-criee/"
-
-[[redirects]]
 from = "/fr/auteurices-du-site/charles-bernstein/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/charles-bernstein/"
 
@@ -5901,10 +5901,6 @@ to = "/en/artists-authors-curators-etc/pierre-jean-giloux/"
 [[redirects]]
 from = "/fr/agenda/2021-12-03-ways-of-publishing/index.html"
 to = "/fr/agenda/2021/ways-of-publishing/"
-
-[[redirects]]
-from = "/en/agenda/at-the-art-center-1/index.html"
-to = "/en/agenda/events-1/at-the-art-center-1/"
 
 [[redirects]]
 from = "/fr/agenda/2021-07-07-lillico/index.html"
@@ -6909,6 +6905,10 @@ to = "/fr/agenda/2003/ugo-rondinone/"
 [[redirects]]
 from = "/fr/vieux-trucs/oeuvres-produites-202154561/lotte-arndt/index.html"
 to = "/fr/tou-te-s-les-artistes-auteurs-autrices-commissaires-etc/lotte-arndt/"
+
+[[redirects]]
+from = "/fr/agenda/a-la-criee/index.html"
+to = "/fr/agenda/rendez-vous-et-evenements/a-la-criee/"
 
 [[redirects]]
 from = "/fr/auteurices-du-site/tessa-giblin/index.html"
